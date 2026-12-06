@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22T12:27:29.270Z",
+  "lastUpdated": "2026-12-06T13:10:00.526Z",
   "entries": [
     {
       "date": "2026-01-09",
@@ -804,16 +804,217 @@
         "n8n-nodes-base.calendly": 0,
         "n8n-nodes-base.zapier": 0
       }
+    },
+    {
+      "date": "2026-12-06",
+      "totalTemplates": 14132,
+      "nodes": {
+        "n8n-nodes-base.stickyNote": 13197,
+        "n8n-nodes-base.code": 9002,
+        "n8n-nodes-base.set": 8168,
+        "n8n-nodes-base.if": 7465,
+        "n8n-nodes-base.httpRequest": 7363,
+        "n8n-nodes-base.googleSheets": 5288,
+        "n8n-nodes-base.scheduleTrigger": 5006,
+        "@n8n/n8n-nodes-langchain.agent": 4120,
+        "n8n-nodes-base.gmail": 3421,
+        "@n8n/n8n-nodes-langchain.lmChatOpenAi": 3225,
+        "n8n-nodes-base.manualTrigger": 3201,
+        "n8n-nodes-base.webhook": 2778,
+        "n8n-nodes-base.merge": 2631,
+        "n8n-nodes-base.wait": 2540,
+        "n8n-nodes-base.slack": 2508,
+        "n8n-nodes-base.splitInBatches": 2367,
+        "n8n-nodes-base.switch": 2345,
+        "@n8n/n8n-nodes-langchain.outputParserStructured": 2329,
+        "n8n-nodes-base.telegram": 1715,
+        "n8n-nodes-base.splitOut": 1677,
+        "@n8n/n8n-nodes-langchain.chainLlm": 1609,
+        "n8n-nodes-base.noOp": 1514,
+        "@n8n/n8n-nodes-langchain.openAi": 1504,
+        "n8n-nodes-base.googleDrive": 1488,
+        "n8n-nodes-base.respondToWebhook": 1423,
+        "n8n-nodes-base.filter": 1419,
+        "n8n-nodes-base.aggregate": 1323,
+        "@n8n/n8n-nodes-langchain.lmChatGoogleGemini": 1294,
+        "@n8n/n8n-nodes-langchain.memoryBufferWindow": 995,
+        "n8n-nodes-base.extractFromFile": 848,
+        "n8n-nodes-base.telegramTrigger": 822,
+        "n8n-nodes-base.emailSend": 760,
+        "n8n-nodes-base.gmailTrigger": 584,
+        "n8n-nodes-base.convertToFile": 535,
+        "@n8n/n8n-nodes-langchain.lmChatOpenRouter": 528,
+        "n8n-nodes-base.limit": 524,
+        "n8n-nodes-base.errorTrigger": 493,
+        "n8n-nodes-base.airtable": 486,
+        "@n8n/n8n-nodes-langchain.lmChatAnthropic": 447,
+        "n8n-nodes-base.notion": 395,
+        "@n8n/n8n-nodes-langchain.documentDefaultDataLoader": 395,
+        "n8n-nodes-base.html": 363,
+        "n8n-nodes-base.removeDuplicates": 345,
+        "n8n-nodes-base.start": 343,
+        "@n8n/n8n-nodes-langchain.embeddingsOpenAi": 340,
+        "n8n-nodes-base.postgres": 333,
+        "@n8n/n8n-nodes-langchain.informationExtractor": 332,
+        "n8n-nodes-base.googleCalendar": 325,
+        "n8n-nodes-base.executeWorkflow": 324,
+        "n8n-nodes-base.googleDriveTrigger": 316,
+        "n8n-nodes-base.rssFeedRead": 282,
+        "n8n-nodes-base.googleSheetsTrigger": 280,
+        "n8n-nodes-base.whatsApp": 278,
+        "@n8n/n8n-nodes-langchain.lmChatGroq": 253,
+        "n8n-nodes-base.googleDocs": 252,
+        "n8n-nodes-base.hubspot": 245,
+        "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter": 241,
+        "n8n-nodes-base.markdown": 220,
+        "@n8n/n8n-nodes-langchain.toolWorkflow": 220,
+        "n8n-nodes-base.discord": 206,
+        "@n8n/n8n-nodes-langchain.toolThink": 201,
+        "n8n-nodes-base.supabase": 200,
+        "n8n-nodes-base.n8n": 182,
+        "n8n-nodes-base.sort": 167,
+        "@n8n/n8n-nodes-langchain.vectorStorePinecone": 164,
+        "@n8n/n8n-nodes-langchain.mcpClientTool": 156,
+        "n8n-nodes-base.crypto": 153,
+        "@n8n/n8n-nodes-langchain.toolCalculator": 150,
+        "@n8n/n8n-nodes-langchain.textClassifier": 146,
+        "n8n-nodes-base.linkedin": 145,
+        "n8n-nodes-base.twilio": 138,
+        "@n8n/n8n-nodes-langchain.lmChatAzureOpenAi": 137,
+        "n8n-nodes-base.wordpress": 134,
+        "n8n-nodes-base.github": 132,
+        "n8n-nodes-base.facebookGraphApi": 127,
+        "n8n-nodes-base.jira": 124,
+        "n8n-nodes-base.microsoftOutlook": 122,
+        "n8n-nodes-base.youtube": 118,
+        "@n8n/n8n-nodes-langchain.vectorStoreSupabase": 116,
+        "n8n-nodes-base.twitter": 112,
+        "@n8n/n8n-nodes-langchain.outputParserAutofixing": 111,
+        "n8n-nodes-base.xml": 105,
+        "@n8n/n8n-nodes-langchain.memoryPostgresChat": 103,
+        "@n8n/n8n-nodes-langchain.toolCode": 99,
+        "n8n-nodes-base.emailReadImap": 96,
+        "@n8n/n8n-nodes-langchain.vectorStoreQdrant": 96,
+        "n8n-nodes-base.dateTime": 95,
+        "n8n-nodes-base.slackTrigger": 94,
+        "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini": 86,
+        "n8n-nodes-base.redis": 80,
+        "@n8n/n8n-nodes-langchain.lmChatOllama": 78,
+        "n8n-nodes-base.clickUp": 76,
+        "@n8n/n8n-nodes-langchain.chainSummarization": 74,
+        "n8n-nodes-base.executeCommand": 70,
+        "n8n-nodes-base.salesforce": 67,
+        "n8n-nodes-base.shopify": 67,
+        "n8n-nodes-base.shopifyTrigger": 67,
+        "n8n-nodes-base.reddit": 65,
+        "@n8n/n8n-nodes-langchain.vectorStoreInMemory": 64,
+        "n8n-nodes-base.ssh": 58,
+        "n8n-nodes-base.function": 56,
+        "n8n-nodes-base.compression": 56,
+        "n8n-nodes-base.spreadsheetFile": 55,
+        "n8n-nodes-base.compareDatasets": 53,
+        "n8n-nodes-base.typeformTrigger": 52,
+        "@n8n/n8n-nodes-langchain.lmChatMistralCloud": 51,
+        "n8n-nodes-base.microsoftTeams": 50,
+        "n8n-nodes-base.stripeTrigger": 46,
+        "n8n-nodes-base.githubTrigger": 43,
+        "@n8n/n8n-nodes-langchain.toolWikipedia": 40,
+        "n8n-nodes-base.cron": 39,
+        "n8n-nodes-base.pipedrive": 39,
+        "@n8n/n8n-nodes-langchain.sentimentAnalysis": 39,
+        "n8n-nodes-base.noCoDB": 38,
+        "n8n-nodes-base.zendesk": 38,
+        "n8n-nodes-base.trello": 38,
+        "n8n-nodes-base.stripe": 38,
+        "n8n-nodes-base.wooCommerce": 37,
+        "@n8n/n8n-nodes-langchain.memoryRedisChat": 36,
+        "n8n-nodes-base.googleCalendarTrigger": 35,
+        "n8n-nodes-base.airtableTrigger": 35,
+        "n8n-nodes-base.notionTrigger": 35,
+        "n8n-nodes-base.awsS3": 34,
+        "n8n-nodes-base.ftp": 33,
+        "n8n-nodes-base.mySql": 31,
+        "@n8n/n8n-nodes-langchain.textSplitterTokenSplitter": 31,
+        "n8n-nodes-base.sendGrid": 30,
+        "n8n-nodes-base.hubspotTrigger": 30,
+        "n8n-nodes-base.asana": 30,
+        "@n8n/n8n-nodes-langchain.chainRetrievalQa": 30,
+        "n8n-nodes-base.mondayCom": 28,
+        "n8n-nodes-base.googleSlides": 27,
+        "n8n-nodes-base.baserow": 27,
+        "n8n-nodes-base.calendlyTrigger": 27,
+        "n8n-nodes-base.graphql": 25,
+        "n8n-nodes-base.googleCloudStorage": 24,
+        "n8n-nodes-base.dropbox": 24,
+        "n8n-nodes-base.openWeatherMap": 24,
+        "n8n-nodes-base.googleAnalytics": 23,
+        "n8n-nodes-base.s3": 23,
+        "n8n-nodes-base.microsoftOneDrive": 22,
+        "n8n-nodes-base.zohoCrm": 21,
+        "n8n-nodes-base.googleTasks": 20,
+        "n8n-nodes-base.mongoDb": 20,
+        "n8n-nodes-base.linear": 20,
+        "n8n-nodes-base.wooCommerceTrigger": 19,
+        "@n8n/n8n-nodes-langchain.toolSerpApi": 19,
+        "n8n-nodes-base.todoist": 18,
+        "n8n-nodes-base.mailchimp": 17,
+        "n8n-nodes-base.googleBigQuery": 17,
+        "n8n-nodes-base.renameKeys": 16,
+        "n8n-nodes-base.gitlab": 14,
+        "n8n-nodes-base.pipedriveTrigger": 12,
+        "n8n-nodes-base.microsoftSql": 11,
+        "n8n-nodes-base.jiraTrigger": 11,
+        "n8n-nodes-base.lemlist": 10,
+        "n8n-nodes-base.mautic": 10,
+        "n8n-nodes-base.mailgun": 8,
+        "n8n-nodes-base.clickUpTrigger": 8,
+        "n8n-nodes-base.snowflake": 7,
+        "n8n-nodes-base.linearTrigger": 7,
+        "n8n-nodes-base.trelloTrigger": 5,
+        "n8n-nodes-base.ghost": 5,
+        "n8n-nodes-base.postgresTrigger": 4,
+        "n8n-nodes-base.freshdesk": 4,
+        "n8n-nodes-base.intercom": 4,
+        "n8n-nodes-base.zendeskTrigger": 4,
+        "n8n-nodes-base.gitlabTrigger": 4,
+        "n8n-nodes-base.box": 4,
+        "n8n-nodes-base.itemLists": 3,
+        "n8n-nodes-base.asanaTrigger": 3,
+        "n8n-nodes-base.elasticsearch": 2,
+        "n8n-nodes-base.sentryIo": 2,
+        "n8n-nodes-base.strapi": 2,
+        "n8n-nodes-base.activeCampaign": 2,
+        "n8n-nodes-base.convertKit": 2,
+        "n8n-nodes-base.awsLambda": 2,
+        "n8n-nodes-base.functionItem": 1,
+        "n8n-nodes-base.writeBinaryFile": 1,
+        "n8n-nodes-base.readPdf": 1,
+        "n8n-nodes-base.awsDynamodb": 1,
+        "n8n-nodes-base.copper": 1,
+        "n8n-nodes-base.bitbucketTrigger": 1,
+        "n8n-nodes-base.contentful": 1,
+        "n8n-nodes-base.segment": 1,
+        "n8n-nodes-base.customerIo": 1,
+        "n8n-nodes-base.workflowTrigger": 0,
+        "n8n-nodes-base.debug": 0,
+        "n8n-nodes-base.readBinaryFiles": 0,
+        "n8n-nodes-base.discordTrigger": 0,
+        "n8n-nodes-base.bitbucket": 0,
+        "n8n-nodes-base.googleForms": 0,
+        "n8n-nodes-base.typeform": 0,
+        "n8n-nodes-base.calendly": 0,
+        "n8n-nodes-base.zapier": 0
+      }
     }
   ],
   "nodeStats": {
     "n8n-nodes-base.stickyNote": {
       "displayName": "Sticky Note",
       "category": "Utility",
-      "currentCount": 13402,
-      "trend": "up",
-      "change": 201,
-      "changePercent": 2,
+      "currentCount": 13197,
+      "trend": "down",
+      "change": -205,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -830,16 +1031,20 @@
         {
           "date": "2026-11-22",
           "count": 13402
+        },
+        {
+          "date": "2026-12-06",
+          "count": 13197
         }
       ]
     },
     "n8n-nodes-base.code": {
       "displayName": "Code",
       "category": "Data Transform",
-      "currentCount": 8982,
+      "currentCount": 9002,
       "trend": "up",
-      "change": 355,
-      "changePercent": 4,
+      "change": 20,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -856,16 +1061,20 @@
         {
           "date": "2026-11-22",
           "count": 8982
+        },
+        {
+          "date": "2026-12-06",
+          "count": 9002
         }
       ]
     },
     "n8n-nodes-base.set": {
       "displayName": "Edit Fields (Set)",
       "category": "Data Transform",
-      "currentCount": 8258,
-      "trend": "up",
-      "change": 213,
-      "changePercent": 3,
+      "currentCount": 8168,
+      "trend": "down",
+      "change": -90,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -882,16 +1091,20 @@
         {
           "date": "2026-11-22",
           "count": 8258
+        },
+        {
+          "date": "2026-12-06",
+          "count": 8168
         }
       ]
     },
     "n8n-nodes-base.if": {
       "displayName": "If",
       "category": "Flow Control",
-      "currentCount": 7530,
-      "trend": "up",
-      "change": 160,
-      "changePercent": 2,
+      "currentCount": 7465,
+      "trend": "down",
+      "change": -65,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -908,16 +1121,20 @@
         {
           "date": "2026-11-22",
           "count": 7530
+        },
+        {
+          "date": "2026-12-06",
+          "count": 7465
         }
       ]
     },
     "n8n-nodes-base.httpRequest": {
       "displayName": "HTTP Request",
       "category": "HTTP & APIs",
-      "currentCount": 7507,
-      "trend": "up",
-      "change": 112,
-      "changePercent": 2,
+      "currentCount": 7363,
+      "trend": "down",
+      "change": -144,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -934,16 +1151,20 @@
         {
           "date": "2026-11-22",
           "count": 7507
+        },
+        {
+          "date": "2026-12-06",
+          "count": 7363
         }
       ]
     },
     "n8n-nodes-base.googleSheets": {
       "displayName": "Google Sheets",
       "category": "Google",
-      "currentCount": 5321,
-      "trend": "up",
-      "change": 124,
-      "changePercent": 2,
+      "currentCount": 5288,
+      "trend": "down",
+      "change": -33,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -960,16 +1181,20 @@
         {
           "date": "2026-11-22",
           "count": 5321
+        },
+        {
+          "date": "2026-12-06",
+          "count": 5288
         }
       ]
     },
     "n8n-nodes-base.scheduleTrigger": {
       "displayName": "Schedule Trigger",
       "category": "Triggers",
-      "currentCount": 4947,
+      "currentCount": 5006,
       "trend": "up",
-      "change": 238,
-      "changePercent": 5,
+      "change": 59,
+      "changePercent": 1,
       "history": [
         {
           "date": "2026-01-09",
@@ -986,16 +1211,20 @@
         {
           "date": "2026-11-22",
           "count": 4947
+        },
+        {
+          "date": "2026-12-06",
+          "count": 5006
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.agent": {
       "displayName": "AI Agent",
       "category": "AI",
-      "currentCount": 4400,
-      "trend": "up",
-      "change": 21,
-      "changePercent": 0,
+      "currentCount": 4120,
+      "trend": "down",
+      "change": -280,
+      "changePercent": -6,
       "history": [
         {
           "date": "2026-01-09",
@@ -1012,16 +1241,20 @@
         {
           "date": "2026-11-22",
           "count": 4400
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4120
         }
       ]
     },
     "n8n-nodes-base.gmail": {
       "displayName": "Gmail",
       "category": "Communication",
-      "currentCount": 3423,
-      "trend": "up",
-      "change": 82,
-      "changePercent": 2,
+      "currentCount": 3421,
+      "trend": "down",
+      "change": -2,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -1038,16 +1271,20 @@
         {
           "date": "2026-11-22",
           "count": 3423
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3421
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.lmChatOpenAi": {
       "displayName": "OpenAI Chat Model",
       "category": "AI",
-      "currentCount": 3363,
-      "trend": "up",
-      "change": 49,
-      "changePercent": 1,
+      "currentCount": 3225,
+      "trend": "down",
+      "change": -138,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -1064,16 +1301,20 @@
         {
           "date": "2026-11-22",
           "count": 3363
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3225
         }
       ]
     },
     "n8n-nodes-base.manualTrigger": {
       "displayName": "Manual Trigger",
       "category": "Triggers",
-      "currentCount": 3223,
-      "trend": "up",
-      "change": 89,
-      "changePercent": 3,
+      "currentCount": 3201,
+      "trend": "down",
+      "change": -22,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -1090,16 +1331,20 @@
         {
           "date": "2026-11-22",
           "count": 3223
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3201
         }
       ]
     },
     "n8n-nodes-base.webhook": {
       "displayName": "Webhook",
       "category": "Triggers",
-      "currentCount": 2866,
-      "trend": "up",
-      "change": 52,
-      "changePercent": 2,
+      "currentCount": 2778,
+      "trend": "down",
+      "change": -88,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -1116,16 +1361,20 @@
         {
           "date": "2026-11-22",
           "count": 2866
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2778
         }
       ]
     },
     "n8n-nodes-base.merge": {
       "displayName": "Merge",
       "category": "Flow Control",
-      "currentCount": 2731,
-      "trend": "up",
-      "change": 27,
-      "changePercent": 1,
+      "currentCount": 2631,
+      "trend": "down",
+      "change": -100,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -1142,16 +1391,20 @@
         {
           "date": "2026-11-22",
           "count": 2731
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2631
         }
       ]
     },
     "n8n-nodes-base.wait": {
       "displayName": "Wait",
       "category": "Flow Control",
-      "currentCount": 2585,
-      "trend": "up",
-      "change": 36,
-      "changePercent": 1,
+      "currentCount": 2540,
+      "trend": "down",
+      "change": -45,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -1168,16 +1421,20 @@
         {
           "date": "2026-11-22",
           "count": 2585
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2540
         }
       ]
     },
     "n8n-nodes-base.slack": {
       "displayName": "Slack",
       "category": "Communication",
-      "currentCount": 2517,
-      "trend": "up",
-      "change": 59,
-      "changePercent": 2,
+      "currentCount": 2508,
+      "trend": "down",
+      "change": -9,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -1194,16 +1451,20 @@
         {
           "date": "2026-11-22",
           "count": 2517
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2508
         }
       ]
     },
     "n8n-nodes-base.splitInBatches": {
       "displayName": "Split In Batches",
       "category": "Flow Control",
-      "currentCount": 2420,
-      "trend": "up",
-      "change": 24,
-      "changePercent": 1,
+      "currentCount": 2367,
+      "trend": "down",
+      "change": -53,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -1220,42 +1481,20 @@
         {
           "date": "2026-11-22",
           "count": 2420
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.outputParserStructured": {
-      "displayName": "Structured Output Parser",
-      "category": "AI",
-      "currentCount": 2377,
-      "trend": "up",
-      "change": 38,
-      "changePercent": 2,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 1206
         },
         {
-          "date": "2026-11-08",
-          "count": 2300
-        },
-        {
-          "date": "2026-11-15",
-          "count": 2339
-        },
-        {
-          "date": "2026-11-22",
-          "count": 2377
+          "date": "2026-12-06",
+          "count": 2367
         }
       ]
     },
     "n8n-nodes-base.switch": {
       "displayName": "Switch",
       "category": "Flow Control",
-      "currentCount": 2366,
-      "trend": "up",
-      "change": 69,
-      "changePercent": 3,
+      "currentCount": 2345,
+      "trend": "down",
+      "change": -21,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -1272,16 +1511,50 @@
         {
           "date": "2026-11-22",
           "count": 2366
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2345
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.outputParserStructured": {
+      "displayName": "Structured Output Parser",
+      "category": "AI",
+      "currentCount": 2329,
+      "trend": "down",
+      "change": -48,
+      "changePercent": -2,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 1206
+        },
+        {
+          "date": "2026-11-08",
+          "count": 2300
+        },
+        {
+          "date": "2026-11-15",
+          "count": 2339
+        },
+        {
+          "date": "2026-11-22",
+          "count": 2377
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2329
         }
       ]
     },
     "n8n-nodes-base.telegram": {
       "displayName": "Telegram",
       "category": "Communication",
-      "currentCount": 1775,
-      "trend": "up",
-      "change": 27,
-      "changePercent": 2,
+      "currentCount": 1715,
+      "trend": "down",
+      "change": -60,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -1298,16 +1571,20 @@
         {
           "date": "2026-11-22",
           "count": 1775
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1715
         }
       ]
     },
     "n8n-nodes-base.splitOut": {
       "displayName": "Split Out",
       "category": "Data Transform",
-      "currentCount": 1687,
-      "trend": "up",
-      "change": 55,
-      "changePercent": 3,
+      "currentCount": 1677,
+      "trend": "down",
+      "change": -10,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -1324,16 +1601,20 @@
         {
           "date": "2026-11-22",
           "count": 1687
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1677
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.chainLlm": {
       "displayName": "Basic LLM Chain",
       "category": "AI",
-      "currentCount": 1607,
+      "currentCount": 1609,
       "trend": "up",
-      "change": 45,
-      "changePercent": 3,
+      "change": 2,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -1350,58 +1631,10 @@
         {
           "date": "2026-11-22",
           "count": 1607
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.openAi": {
-      "displayName": "OpenAI",
-      "category": "AI",
-      "currentCount": 1526,
-      "trend": "up",
-      "change": 27,
-      "changePercent": 2,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 924
         },
         {
-          "date": "2026-11-08",
-          "count": 1483
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1499
-        },
-        {
-          "date": "2026-11-22",
-          "count": 1526
-        }
-      ]
-    },
-    "n8n-nodes-base.googleDrive": {
-      "displayName": "Google Drive",
-      "category": "Google",
-      "currentCount": 1524,
-      "trend": "up",
-      "change": 13,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 896
-        },
-        {
-          "date": "2026-11-08",
-          "count": 1492
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1511
-        },
-        {
-          "date": "2026-11-22",
-          "count": 1524
+          "date": "2026-12-06",
+          "count": 1609
         }
       ]
     },
@@ -1409,9 +1642,9 @@
       "displayName": "No Operation",
       "category": "Flow Control",
       "currentCount": 1514,
-      "trend": "up",
-      "change": 43,
-      "changePercent": 3,
+      "trend": "stable",
+      "change": 0,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -1428,16 +1661,80 @@
         {
           "date": "2026-11-22",
           "count": 1514
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1514
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.openAi": {
+      "displayName": "OpenAI",
+      "category": "AI",
+      "currentCount": 1504,
+      "trend": "down",
+      "change": -22,
+      "changePercent": -1,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 924
+        },
+        {
+          "date": "2026-11-08",
+          "count": 1483
+        },
+        {
+          "date": "2026-11-15",
+          "count": 1499
+        },
+        {
+          "date": "2026-11-22",
+          "count": 1526
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1504
+        }
+      ]
+    },
+    "n8n-nodes-base.googleDrive": {
+      "displayName": "Google Drive",
+      "category": "Google",
+      "currentCount": 1488,
+      "trend": "down",
+      "change": -36,
+      "changePercent": -2,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 896
+        },
+        {
+          "date": "2026-11-08",
+          "count": 1492
+        },
+        {
+          "date": "2026-11-15",
+          "count": 1511
+        },
+        {
+          "date": "2026-11-22",
+          "count": 1524
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1488
         }
       ]
     },
     "n8n-nodes-base.respondToWebhook": {
       "displayName": "Respond to Webhook",
       "category": "Flow Control",
-      "currentCount": 1467,
-      "trend": "up",
-      "change": 36,
-      "changePercent": 3,
+      "currentCount": 1423,
+      "trend": "down",
+      "change": -44,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -1454,16 +1751,20 @@
         {
           "date": "2026-11-22",
           "count": 1467
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1423
         }
       ]
     },
     "n8n-nodes-base.filter": {
       "displayName": "Filter",
       "category": "Data Transform",
-      "currentCount": 1422,
-      "trend": "up",
-      "change": 32,
-      "changePercent": 2,
+      "currentCount": 1419,
+      "trend": "down",
+      "change": -3,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -1480,42 +1781,20 @@
         {
           "date": "2026-11-22",
           "count": 1422
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.lmChatGoogleGemini": {
-      "displayName": "Google Gemini Chat Model",
-      "category": "AI",
-      "currentCount": 1340,
-      "trend": "up",
-      "change": 9,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 748
         },
         {
-          "date": "2026-11-08",
-          "count": 1321
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1331
-        },
-        {
-          "date": "2026-11-22",
-          "count": 1340
+          "date": "2026-12-06",
+          "count": 1419
         }
       ]
     },
     "n8n-nodes-base.aggregate": {
       "displayName": "Aggregate",
       "category": "Data Transform",
-      "currentCount": 1330,
-      "trend": "up",
-      "change": 27,
-      "changePercent": 2,
+      "currentCount": 1323,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -1532,16 +1811,50 @@
         {
           "date": "2026-11-22",
           "count": 1330
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1323
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.lmChatGoogleGemini": {
+      "displayName": "Google Gemini Chat Model",
+      "category": "AI",
+      "currentCount": 1294,
+      "trend": "down",
+      "change": -46,
+      "changePercent": -3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 748
+        },
+        {
+          "date": "2026-11-08",
+          "count": 1321
+        },
+        {
+          "date": "2026-11-15",
+          "count": 1331
+        },
+        {
+          "date": "2026-11-22",
+          "count": 1340
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1294
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.memoryBufferWindow": {
       "displayName": "Simple Memory",
       "category": "AI",
-      "currentCount": 1108,
-      "trend": "up",
-      "change": 4,
-      "changePercent": 0,
+      "currentCount": 995,
+      "trend": "down",
+      "change": -113,
+      "changePercent": -10,
       "history": [
         {
           "date": "2026-01-09",
@@ -1558,16 +1871,20 @@
         {
           "date": "2026-11-22",
           "count": 1108
+        },
+        {
+          "date": "2026-12-06",
+          "count": 995
         }
       ]
     },
     "n8n-nodes-base.extractFromFile": {
       "displayName": "Extract From File",
       "category": "Files",
-      "currentCount": 866,
-      "trend": "up",
-      "change": 15,
-      "changePercent": 2,
+      "currentCount": 848,
+      "trend": "down",
+      "change": -18,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -1584,16 +1901,20 @@
         {
           "date": "2026-11-22",
           "count": 866
+        },
+        {
+          "date": "2026-12-06",
+          "count": 848
         }
       ]
     },
     "n8n-nodes-base.telegramTrigger": {
       "displayName": "Telegram Trigger",
       "category": "Communication",
-      "currentCount": 852,
-      "trend": "up",
-      "change": 7,
-      "changePercent": 1,
+      "currentCount": 822,
+      "trend": "down",
+      "change": -30,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -1610,16 +1931,20 @@
         {
           "date": "2026-11-22",
           "count": 852
+        },
+        {
+          "date": "2026-12-06",
+          "count": 822
         }
       ]
     },
     "n8n-nodes-base.emailSend": {
       "displayName": "Send Email",
       "category": "Communication",
-      "currentCount": 787,
-      "trend": "up",
-      "change": 17,
-      "changePercent": 2,
+      "currentCount": 760,
+      "trend": "down",
+      "change": -27,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -1636,16 +1961,20 @@
         {
           "date": "2026-11-22",
           "count": 787
+        },
+        {
+          "date": "2026-12-06",
+          "count": 760
         }
       ]
     },
     "n8n-nodes-base.gmailTrigger": {
       "displayName": "Gmail Trigger",
       "category": "Communication",
-      "currentCount": 580,
+      "currentCount": 584,
       "trend": "up",
-      "change": 15,
-      "changePercent": 3,
+      "change": 4,
+      "changePercent": 1,
       "history": [
         {
           "date": "2026-01-09",
@@ -1662,42 +1991,20 @@
         {
           "date": "2026-11-22",
           "count": 580
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.lmChatOpenRouter": {
-      "displayName": "OpenRouter Chat Model",
-      "category": "AI",
-      "currentCount": 553,
-      "trend": "up",
-      "change": 5,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 338
         },
         {
-          "date": "2026-11-08",
-          "count": 547
-        },
-        {
-          "date": "2026-11-15",
-          "count": 548
-        },
-        {
-          "date": "2026-11-22",
-          "count": 553
+          "date": "2026-12-06",
+          "count": 584
         }
       ]
     },
     "n8n-nodes-base.convertToFile": {
       "displayName": "Convert to File",
       "category": "Files",
-      "currentCount": 549,
-      "trend": "up",
-      "change": 12,
-      "changePercent": 2,
+      "currentCount": 535,
+      "trend": "down",
+      "change": -14,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -1714,16 +2021,50 @@
         {
           "date": "2026-11-22",
           "count": 549
+        },
+        {
+          "date": "2026-12-06",
+          "count": 535
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.lmChatOpenRouter": {
+      "displayName": "OpenRouter Chat Model",
+      "category": "AI",
+      "currentCount": 528,
+      "trend": "down",
+      "change": -25,
+      "changePercent": -5,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 338
+        },
+        {
+          "date": "2026-11-08",
+          "count": 547
+        },
+        {
+          "date": "2026-11-15",
+          "count": 548
+        },
+        {
+          "date": "2026-11-22",
+          "count": 553
+        },
+        {
+          "date": "2026-12-06",
+          "count": 528
         }
       ]
     },
     "n8n-nodes-base.limit": {
       "displayName": "Limit",
       "category": "Data Transform",
-      "currentCount": 522,
+      "currentCount": 524,
       "trend": "up",
-      "change": 17,
-      "changePercent": 3,
+      "change": 2,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -1740,68 +2081,20 @@
         {
           "date": "2026-11-22",
           "count": 522
-        }
-      ]
-    },
-    "n8n-nodes-base.airtable": {
-      "displayName": "Airtable",
-      "category": "Database & Storage",
-      "currentCount": 506,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 330
         },
         {
-          "date": "2026-11-08",
-          "count": 505
-        },
-        {
-          "date": "2026-11-15",
-          "count": 505
-        },
-        {
-          "date": "2026-11-22",
-          "count": 506
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.lmChatAnthropic": {
-      "displayName": "Anthropic Chat Model",
-      "category": "AI",
-      "currentCount": 493,
-      "trend": "up",
-      "change": 11,
-      "changePercent": 2,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 158
-        },
-        {
-          "date": "2026-11-08",
-          "count": 471
-        },
-        {
-          "date": "2026-11-15",
-          "count": 482
-        },
-        {
-          "date": "2026-11-22",
-          "count": 493
+          "date": "2026-12-06",
+          "count": 524
         }
       ]
     },
     "n8n-nodes-base.errorTrigger": {
       "displayName": "Error Trigger",
       "category": "Triggers",
-      "currentCount": 474,
+      "currentCount": 493,
       "trend": "up",
-      "change": 28,
-      "changePercent": 6,
+      "change": 19,
+      "changePercent": 4,
       "history": [
         {
           "date": "2026-01-09",
@@ -1818,42 +2111,80 @@
         {
           "date": "2026-11-22",
           "count": 474
+        },
+        {
+          "date": "2026-12-06",
+          "count": 493
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.documentDefaultDataLoader": {
-      "displayName": "Default Data Loader",
-      "category": "AI",
-      "currentCount": 413,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 0,
+    "n8n-nodes-base.airtable": {
+      "displayName": "Airtable",
+      "category": "Database & Storage",
+      "currentCount": 486,
+      "trend": "down",
+      "change": -20,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 275
+          "count": 330
         },
         {
           "date": "2026-11-08",
-          "count": 410
+          "count": 505
         },
         {
           "date": "2026-11-15",
-          "count": 411
+          "count": 505
         },
         {
           "date": "2026-11-22",
-          "count": 413
+          "count": 506
+        },
+        {
+          "date": "2026-12-06",
+          "count": 486
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.lmChatAnthropic": {
+      "displayName": "Anthropic Chat Model",
+      "category": "AI",
+      "currentCount": 447,
+      "trend": "down",
+      "change": -46,
+      "changePercent": -9,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 158
+        },
+        {
+          "date": "2026-11-08",
+          "count": 471
+        },
+        {
+          "date": "2026-11-15",
+          "count": 482
+        },
+        {
+          "date": "2026-11-22",
+          "count": 493
+        },
+        {
+          "date": "2026-12-06",
+          "count": 447
         }
       ]
     },
     "n8n-nodes-base.notion": {
       "displayName": "Notion",
       "category": "Database & Storage",
-      "currentCount": 411,
-      "trend": "up",
-      "change": 3,
-      "changePercent": 1,
+      "currentCount": 395,
+      "trend": "down",
+      "change": -16,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -1870,41 +2201,49 @@
         {
           "date": "2026-11-22",
           "count": 411
+        },
+        {
+          "date": "2026-12-06",
+          "count": 395
         }
       ]
     },
-    "n8n-nodes-base.start": {
-      "displayName": "Start",
-      "category": "Triggers",
-      "currentCount": 372,
+    "@n8n/n8n-nodes-langchain.documentDefaultDataLoader": {
+      "displayName": "Default Data Loader",
+      "category": "AI",
+      "currentCount": 395,
       "trend": "down",
-      "change": -29,
-      "changePercent": -7,
+      "change": -18,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 401
+          "count": 275
         },
         {
           "date": "2026-11-08",
-          "count": 401
+          "count": 410
         },
         {
           "date": "2026-11-15",
-          "count": 401
+          "count": 411
         },
         {
           "date": "2026-11-22",
-          "count": 372
+          "count": 413
+        },
+        {
+          "date": "2026-12-06",
+          "count": 395
         }
       ]
     },
     "n8n-nodes-base.html": {
       "displayName": "HTML",
       "category": "Data Transform",
-      "currentCount": 361,
+      "currentCount": 363,
       "trend": "up",
-      "change": 4,
+      "change": 2,
       "changePercent": 1,
       "history": [
         {
@@ -1922,146 +2261,20 @@
         {
           "date": "2026-11-22",
           "count": 361
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.embeddingsOpenAi": {
-      "displayName": "Embeddings OpenAI",
-      "category": "AI",
-      "currentCount": 360,
-      "trend": "up",
-      "change": 3,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 247
         },
         {
-          "date": "2026-11-08",
-          "count": 356
-        },
-        {
-          "date": "2026-11-15",
-          "count": 357
-        },
-        {
-          "date": "2026-11-22",
-          "count": 360
-        }
-      ]
-    },
-    "n8n-nodes-base.postgres": {
-      "displayName": "Postgres",
-      "category": "Database & Storage",
-      "currentCount": 357,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 166
-        },
-        {
-          "date": "2026-11-08",
-          "count": 355
-        },
-        {
-          "date": "2026-11-15",
-          "count": 355
-        },
-        {
-          "date": "2026-11-22",
-          "count": 357
-        }
-      ]
-    },
-    "n8n-nodes-base.googleCalendar": {
-      "displayName": "Google Calendar",
-      "category": "Google",
-      "currentCount": 332,
-      "trend": "up",
-      "change": 7,
-      "changePercent": 2,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 155
-        },
-        {
-          "date": "2026-11-08",
-          "count": 317
-        },
-        {
-          "date": "2026-11-15",
-          "count": 325
-        },
-        {
-          "date": "2026-11-22",
-          "count": 332
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.informationExtractor": {
-      "displayName": "Information Extractor",
-      "category": "AI",
-      "currentCount": 332,
-      "trend": "up",
-      "change": 15,
-      "changePercent": 5,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 172
-        },
-        {
-          "date": "2026-11-08",
-          "count": 313
-        },
-        {
-          "date": "2026-11-15",
-          "count": 317
-        },
-        {
-          "date": "2026-11-22",
-          "count": 332
-        }
-      ]
-    },
-    "n8n-nodes-base.executeWorkflow": {
-      "displayName": "Execute Workflow",
-      "category": "Flow Control",
-      "currentCount": 324,
-      "trend": "up",
-      "change": 8,
-      "changePercent": 3,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 196
-        },
-        {
-          "date": "2026-11-08",
-          "count": 313
-        },
-        {
-          "date": "2026-11-15",
-          "count": 316
-        },
-        {
-          "date": "2026-11-22",
-          "count": 324
+          "date": "2026-12-06",
+          "count": 363
         }
       ]
     },
     "n8n-nodes-base.removeDuplicates": {
       "displayName": "Remove Duplicates",
       "category": "Data Transform",
-      "currentCount": 320,
+      "currentCount": 345,
       "trend": "up",
-      "change": 29,
-      "changePercent": 10,
+      "change": 25,
+      "changePercent": 8,
       "history": [
         {
           "date": "2026-01-09",
@@ -2078,16 +2291,200 @@
         {
           "date": "2026-11-22",
           "count": 320
+        },
+        {
+          "date": "2026-12-06",
+          "count": 345
+        }
+      ]
+    },
+    "n8n-nodes-base.start": {
+      "displayName": "Start",
+      "category": "Triggers",
+      "currentCount": 343,
+      "trend": "down",
+      "change": -29,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 401
+        },
+        {
+          "date": "2026-11-08",
+          "count": 401
+        },
+        {
+          "date": "2026-11-15",
+          "count": 401
+        },
+        {
+          "date": "2026-11-22",
+          "count": 372
+        },
+        {
+          "date": "2026-12-06",
+          "count": 343
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.embeddingsOpenAi": {
+      "displayName": "Embeddings OpenAI",
+      "category": "AI",
+      "currentCount": 340,
+      "trend": "down",
+      "change": -20,
+      "changePercent": -6,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 247
+        },
+        {
+          "date": "2026-11-08",
+          "count": 356
+        },
+        {
+          "date": "2026-11-15",
+          "count": 357
+        },
+        {
+          "date": "2026-11-22",
+          "count": 360
+        },
+        {
+          "date": "2026-12-06",
+          "count": 340
+        }
+      ]
+    },
+    "n8n-nodes-base.postgres": {
+      "displayName": "Postgres",
+      "category": "Database & Storage",
+      "currentCount": 333,
+      "trend": "down",
+      "change": -24,
+      "changePercent": -7,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 166
+        },
+        {
+          "date": "2026-11-08",
+          "count": 355
+        },
+        {
+          "date": "2026-11-15",
+          "count": 355
+        },
+        {
+          "date": "2026-11-22",
+          "count": 357
+        },
+        {
+          "date": "2026-12-06",
+          "count": 333
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.informationExtractor": {
+      "displayName": "Information Extractor",
+      "category": "AI",
+      "currentCount": 332,
+      "trend": "stable",
+      "change": 0,
+      "changePercent": 0,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 172
+        },
+        {
+          "date": "2026-11-08",
+          "count": 313
+        },
+        {
+          "date": "2026-11-15",
+          "count": 317
+        },
+        {
+          "date": "2026-11-22",
+          "count": 332
+        },
+        {
+          "date": "2026-12-06",
+          "count": 332
+        }
+      ]
+    },
+    "n8n-nodes-base.googleCalendar": {
+      "displayName": "Google Calendar",
+      "category": "Google",
+      "currentCount": 325,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -2,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 155
+        },
+        {
+          "date": "2026-11-08",
+          "count": 317
+        },
+        {
+          "date": "2026-11-15",
+          "count": 325
+        },
+        {
+          "date": "2026-11-22",
+          "count": 332
+        },
+        {
+          "date": "2026-12-06",
+          "count": 325
+        }
+      ]
+    },
+    "n8n-nodes-base.executeWorkflow": {
+      "displayName": "Execute Workflow",
+      "category": "Flow Control",
+      "currentCount": 324,
+      "trend": "stable",
+      "change": 0,
+      "changePercent": 0,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 196
+        },
+        {
+          "date": "2026-11-08",
+          "count": 313
+        },
+        {
+          "date": "2026-11-15",
+          "count": 316
+        },
+        {
+          "date": "2026-11-22",
+          "count": 324
+        },
+        {
+          "date": "2026-12-06",
+          "count": 324
         }
       ]
     },
     "n8n-nodes-base.googleDriveTrigger": {
       "displayName": "Google Drive Trigger",
       "category": "Google",
-      "currentCount": 320,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 0,
+      "currentCount": 316,
+      "trend": "down",
+      "change": -4,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -2104,42 +2501,20 @@
         {
           "date": "2026-11-22",
           "count": 320
-        }
-      ]
-    },
-    "n8n-nodes-base.whatsApp": {
-      "displayName": "WhatsApp Business Cloud",
-      "category": "Communication",
-      "currentCount": 292,
-      "trend": "up",
-      "change": 5,
-      "changePercent": 2,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 141
         },
         {
-          "date": "2026-11-08",
-          "count": 282
-        },
-        {
-          "date": "2026-11-15",
-          "count": 287
-        },
-        {
-          "date": "2026-11-22",
-          "count": 292
+          "date": "2026-12-06",
+          "count": 316
         }
       ]
     },
     "n8n-nodes-base.rssFeedRead": {
       "displayName": "RSS Feed Read",
       "category": "HTTP & APIs",
-      "currentCount": 289,
-      "trend": "up",
-      "change": 5,
-      "changePercent": 2,
+      "currentCount": 282,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -2156,16 +2531,20 @@
         {
           "date": "2026-11-22",
           "count": 289
+        },
+        {
+          "date": "2026-12-06",
+          "count": 282
         }
       ]
     },
     "n8n-nodes-base.googleSheetsTrigger": {
       "displayName": "Google Sheets Trigger",
       "category": "Google",
-      "currentCount": 285,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
+      "currentCount": 280,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -2182,68 +2561,50 @@
         {
           "date": "2026-11-22",
           "count": 285
+        },
+        {
+          "date": "2026-12-06",
+          "count": 280
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.toolWorkflow": {
-      "displayName": "Call n8n Workflow Tool",
-      "category": "AI",
-      "currentCount": 269,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
+    "n8n-nodes-base.whatsApp": {
+      "displayName": "WhatsApp Business Cloud",
+      "category": "Communication",
+      "currentCount": 278,
+      "trend": "down",
+      "change": -14,
+      "changePercent": -5,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 220
+          "count": 141
         },
         {
           "date": "2026-11-08",
-          "count": 266
+          "count": 282
         },
         {
           "date": "2026-11-15",
-          "count": 267
+          "count": 287
         },
         {
           "date": "2026-11-22",
-          "count": 269
-        }
-      ]
-    },
-    "n8n-nodes-base.googleDocs": {
-      "displayName": "Google Docs",
-      "category": "Google",
-      "currentCount": 262,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 162
+          "count": 292
         },
         {
-          "date": "2026-11-08",
-          "count": 257
-        },
-        {
-          "date": "2026-11-15",
-          "count": 262
-        },
-        {
-          "date": "2026-11-22",
-          "count": 262
+          "date": "2026-12-06",
+          "count": 278
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.lmChatGroq": {
       "displayName": "Groq Chat Model",
       "category": "AI",
-      "currentCount": 258,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 0,
+      "currentCount": 253,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -2260,42 +2621,50 @@
         {
           "date": "2026-11-22",
           "count": 258
+        },
+        {
+          "date": "2026-12-06",
+          "count": 253
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter": {
-      "displayName": "Recursive Character Text Splitter",
-      "category": "AI",
-      "currentCount": 249,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
+    "n8n-nodes-base.googleDocs": {
+      "displayName": "Google Docs",
+      "category": "Google",
+      "currentCount": 252,
+      "trend": "down",
+      "change": -10,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 182
+          "count": 162
         },
         {
           "date": "2026-11-08",
-          "count": 247
+          "count": 257
         },
         {
           "date": "2026-11-15",
-          "count": 247
+          "count": 262
         },
         {
           "date": "2026-11-22",
-          "count": 249
+          "count": 262
+        },
+        {
+          "date": "2026-12-06",
+          "count": 252
         }
       ]
     },
     "n8n-nodes-base.hubspot": {
       "displayName": "HubSpot",
       "category": "CRM & Sales",
-      "currentCount": 246,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
+      "currentCount": 245,
+      "trend": "down",
+      "change": -1,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -2312,16 +2681,50 @@
         {
           "date": "2026-11-22",
           "count": 246
+        },
+        {
+          "date": "2026-12-06",
+          "count": 245
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter": {
+      "displayName": "Recursive Character Text Splitter",
+      "category": "AI",
+      "currentCount": 241,
+      "trend": "down",
+      "change": -8,
+      "changePercent": -3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 182
+        },
+        {
+          "date": "2026-11-08",
+          "count": 247
+        },
+        {
+          "date": "2026-11-15",
+          "count": 247
+        },
+        {
+          "date": "2026-11-22",
+          "count": 249
+        },
+        {
+          "date": "2026-12-06",
+          "count": 241
         }
       ]
     },
     "n8n-nodes-base.markdown": {
       "displayName": "Markdown",
       "category": "Data Transform",
-      "currentCount": 227,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
+      "currentCount": 220,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -2338,42 +2741,50 @@
         {
           "date": "2026-11-22",
           "count": 227
+        },
+        {
+          "date": "2026-12-06",
+          "count": 220
         }
       ]
     },
-    "n8n-nodes-base.supabase": {
-      "displayName": "Supabase",
-      "category": "Database & Storage",
-      "currentCount": 211,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+    "@n8n/n8n-nodes-langchain.toolWorkflow": {
+      "displayName": "Call n8n Workflow Tool",
+      "category": "AI",
+      "currentCount": 220,
+      "trend": "down",
+      "change": -49,
+      "changePercent": -18,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 104
+          "count": 220
         },
         {
           "date": "2026-11-08",
-          "count": 211
+          "count": 266
         },
         {
           "date": "2026-11-15",
-          "count": 211
+          "count": 267
         },
         {
           "date": "2026-11-22",
-          "count": 211
+          "count": 269
+        },
+        {
+          "date": "2026-12-06",
+          "count": 220
         }
       ]
     },
     "n8n-nodes-base.discord": {
       "displayName": "Discord",
       "category": "Communication",
-      "currentCount": 208,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 206,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -1,
       "history": [
         {
           "date": "2026-01-09",
@@ -2390,6 +2801,10 @@
         {
           "date": "2026-11-22",
           "count": 208
+        },
+        {
+          "date": "2026-12-06",
+          "count": 206
         }
       ]
     },
@@ -2397,9 +2812,9 @@
       "displayName": "Think Tool",
       "category": "AI",
       "currentCount": 201,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
+      "trend": "stable",
+      "change": 0,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -2416,16 +2831,50 @@
         {
           "date": "2026-11-22",
           "count": 201
+        },
+        {
+          "date": "2026-12-06",
+          "count": 201
+        }
+      ]
+    },
+    "n8n-nodes-base.supabase": {
+      "displayName": "Supabase",
+      "category": "Database & Storage",
+      "currentCount": 200,
+      "trend": "down",
+      "change": -11,
+      "changePercent": -5,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 104
+        },
+        {
+          "date": "2026-11-08",
+          "count": 211
+        },
+        {
+          "date": "2026-11-15",
+          "count": 211
+        },
+        {
+          "date": "2026-11-22",
+          "count": 211
+        },
+        {
+          "date": "2026-12-06",
+          "count": 200
         }
       ]
     },
     "n8n-nodes-base.n8n": {
       "displayName": "n8n",
       "category": "Utility",
-      "currentCount": 185,
-      "trend": "up",
-      "change": 3,
-      "changePercent": 2,
+      "currentCount": 182,
+      "trend": "down",
+      "change": -3,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -2442,94 +2891,20 @@
         {
           "date": "2026-11-22",
           "count": 185
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.vectorStorePinecone": {
-      "displayName": "Pinecone Vector Store",
-      "category": "AI",
-      "currentCount": 168,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 108
         },
         {
-          "date": "2026-11-08",
-          "count": 167
-        },
-        {
-          "date": "2026-11-15",
-          "count": 167
-        },
-        {
-          "date": "2026-11-22",
-          "count": 168
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.toolCalculator": {
-      "displayName": "Calculator",
-      "category": "AI",
-      "currentCount": 168,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 105
-        },
-        {
-          "date": "2026-11-08",
-          "count": 167
-        },
-        {
-          "date": "2026-11-15",
-          "count": 167
-        },
-        {
-          "date": "2026-11-22",
-          "count": 168
-        }
-      ]
-    },
-    "n8n-nodes-base.function": {
-      "displayName": "Function",
-      "category": "Data Transform",
-      "currentCount": 164,
-      "trend": "down",
-      "change": -173,
-      "changePercent": -51,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 316
-        },
-        {
-          "date": "2026-11-08",
-          "count": 337
-        },
-        {
-          "date": "2026-11-15",
-          "count": 337
-        },
-        {
-          "date": "2026-11-22",
-          "count": 164
+          "date": "2026-12-06",
+          "count": 182
         }
       ]
     },
     "n8n-nodes-base.sort": {
       "displayName": "Sort",
       "category": "Data Transform",
-      "currentCount": 162,
+      "currentCount": 167,
       "trend": "up",
-      "change": 6,
-      "changePercent": 4,
+      "change": 5,
+      "changePercent": 3,
       "history": [
         {
           "date": "2026-01-09",
@@ -2546,16 +2921,50 @@
         {
           "date": "2026-11-22",
           "count": 162
+        },
+        {
+          "date": "2026-12-06",
+          "count": 167
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.vectorStorePinecone": {
+      "displayName": "Pinecone Vector Store",
+      "category": "AI",
+      "currentCount": 164,
+      "trend": "down",
+      "change": -4,
+      "changePercent": -2,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 108
+        },
+        {
+          "date": "2026-11-08",
+          "count": 167
+        },
+        {
+          "date": "2026-11-15",
+          "count": 167
+        },
+        {
+          "date": "2026-11-22",
+          "count": 168
+        },
+        {
+          "date": "2026-12-06",
+          "count": 164
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.mcpClientTool": {
       "displayName": "MCP Client Tool",
       "category": "AI",
-      "currentCount": 159,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 156,
+      "trend": "down",
+      "change": -3,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -2572,117 +2981,17 @@
         {
           "date": "2026-11-22",
           "count": 159
-        }
-      ]
-    },
-    "n8n-nodes-base.linkedin": {
-      "displayName": "LinkedIn",
-      "category": "Social Media",
-      "currentCount": 158,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 100
         },
         {
-          "date": "2026-11-08",
-          "count": 155
-        },
-        {
-          "date": "2026-11-15",
-          "count": 157
-        },
-        {
-          "date": "2026-11-22",
-          "count": 158
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.textClassifier": {
-      "displayName": "Text Classifier",
-      "category": "AI",
-      "currentCount": 147,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 109
-        },
-        {
-          "date": "2026-11-08",
-          "count": 143
-        },
-        {
-          "date": "2026-11-15",
-          "count": 145
-        },
-        {
-          "date": "2026-11-22",
-          "count": 147
-        }
-      ]
-    },
-    "n8n-nodes-base.wordpress": {
-      "displayName": "WordPress",
-      "category": "CMS",
-      "currentCount": 144,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 97
-        },
-        {
-          "date": "2026-11-08",
-          "count": 141
-        },
-        {
-          "date": "2026-11-15",
-          "count": 143
-        },
-        {
-          "date": "2026-11-22",
-          "count": 144
-        }
-      ]
-    },
-    "n8n-nodes-base.twilio": {
-      "displayName": "Twilio",
-      "category": "Communication",
-      "currentCount": 143,
-      "trend": "up",
-      "change": 3,
-      "changePercent": 2,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 62
-        },
-        {
-          "date": "2026-11-08",
-          "count": 139
-        },
-        {
-          "date": "2026-11-15",
-          "count": 140
-        },
-        {
-          "date": "2026-11-22",
-          "count": 143
+          "date": "2026-12-06",
+          "count": 156
         }
       ]
     },
     "n8n-nodes-base.crypto": {
       "displayName": "Crypto",
       "category": "Data Transform",
-      "currentCount": 142,
+      "currentCount": 153,
       "trend": "up",
       "change": 11,
       "changePercent": 8,
@@ -2702,16 +3011,140 @@
         {
           "date": "2026-11-22",
           "count": 142
+        },
+        {
+          "date": "2026-12-06",
+          "count": 153
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.toolCalculator": {
+      "displayName": "Calculator",
+      "category": "AI",
+      "currentCount": 150,
+      "trend": "down",
+      "change": -18,
+      "changePercent": -11,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 105
+        },
+        {
+          "date": "2026-11-08",
+          "count": 167
+        },
+        {
+          "date": "2026-11-15",
+          "count": 167
+        },
+        {
+          "date": "2026-11-22",
+          "count": 168
+        },
+        {
+          "date": "2026-12-06",
+          "count": 150
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.textClassifier": {
+      "displayName": "Text Classifier",
+      "category": "AI",
+      "currentCount": 146,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -1,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 109
+        },
+        {
+          "date": "2026-11-08",
+          "count": 143
+        },
+        {
+          "date": "2026-11-15",
+          "count": 145
+        },
+        {
+          "date": "2026-11-22",
+          "count": 147
+        },
+        {
+          "date": "2026-12-06",
+          "count": 146
+        }
+      ]
+    },
+    "n8n-nodes-base.linkedin": {
+      "displayName": "LinkedIn",
+      "category": "Social Media",
+      "currentCount": 145,
+      "trend": "down",
+      "change": -13,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 100
+        },
+        {
+          "date": "2026-11-08",
+          "count": 155
+        },
+        {
+          "date": "2026-11-15",
+          "count": 157
+        },
+        {
+          "date": "2026-11-22",
+          "count": 158
+        },
+        {
+          "date": "2026-12-06",
+          "count": 145
+        }
+      ]
+    },
+    "n8n-nodes-base.twilio": {
+      "displayName": "Twilio",
+      "category": "Communication",
+      "currentCount": 138,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 62
+        },
+        {
+          "date": "2026-11-08",
+          "count": 139
+        },
+        {
+          "date": "2026-11-15",
+          "count": 140
+        },
+        {
+          "date": "2026-11-22",
+          "count": 143
+        },
+        {
+          "date": "2026-12-06",
+          "count": 138
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.lmChatAzureOpenAi": {
       "displayName": "Azure OpenAI Chat Model",
       "category": "AI",
-      "currentCount": 142,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 137,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -2728,42 +3161,50 @@
         {
           "date": "2026-11-22",
           "count": 142
+        },
+        {
+          "date": "2026-12-06",
+          "count": 137
         }
       ]
     },
-    "n8n-nodes-base.cron": {
-      "displayName": "Cron",
-      "category": "Triggers",
-      "currentCount": 141,
+    "n8n-nodes-base.wordpress": {
+      "displayName": "WordPress",
+      "category": "CMS",
+      "currentCount": 134,
       "trend": "down",
-      "change": -105,
-      "changePercent": -43,
+      "change": -10,
+      "changePercent": -7,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 232
+          "count": 97
         },
         {
           "date": "2026-11-08",
-          "count": 246
+          "count": 141
         },
         {
           "date": "2026-11-15",
-          "count": 246
+          "count": 143
         },
         {
           "date": "2026-11-22",
-          "count": 141
+          "count": 144
+        },
+        {
+          "date": "2026-12-06",
+          "count": 134
         }
       ]
     },
     "n8n-nodes-base.github": {
       "displayName": "GitHub",
       "category": "Developer Tools",
-      "currentCount": 140,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 132,
+      "trend": "down",
+      "change": -8,
+      "changePercent": -6,
       "history": [
         {
           "date": "2026-01-09",
@@ -2780,16 +3221,20 @@
         {
           "date": "2026-11-22",
           "count": 140
+        },
+        {
+          "date": "2026-12-06",
+          "count": 132
         }
       ]
     },
     "n8n-nodes-base.facebookGraphApi": {
       "displayName": "Facebook Graph API",
       "category": "Social Media",
-      "currentCount": 139,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
+      "currentCount": 127,
+      "trend": "down",
+      "change": -12,
+      "changePercent": -9,
       "history": [
         {
           "date": "2026-01-09",
@@ -2806,16 +3251,20 @@
         {
           "date": "2026-11-22",
           "count": 139
+        },
+        {
+          "date": "2026-12-06",
+          "count": 127
         }
       ]
     },
     "n8n-nodes-base.jira": {
       "displayName": "Jira",
       "category": "Productivity",
-      "currentCount": 133,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
+      "currentCount": 124,
+      "trend": "down",
+      "change": -9,
+      "changePercent": -7,
       "history": [
         {
           "date": "2026-01-09",
@@ -2832,42 +3281,20 @@
         {
           "date": "2026-11-22",
           "count": 133
-        }
-      ]
-    },
-    "n8n-nodes-base.twitter": {
-      "displayName": "X (Twitter)",
-      "category": "Social Media",
-      "currentCount": 131,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 102
         },
         {
-          "date": "2026-11-08",
-          "count": 128
-        },
-        {
-          "date": "2026-11-15",
-          "count": 130
-        },
-        {
-          "date": "2026-11-22",
-          "count": 131
+          "date": "2026-12-06",
+          "count": 124
         }
       ]
     },
     "n8n-nodes-base.microsoftOutlook": {
       "displayName": "Microsoft Outlook",
       "category": "Other",
-      "currentCount": 128,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 122,
+      "trend": "down",
+      "change": -6,
+      "changePercent": -5,
       "history": [
         {
           "date": "2026-01-09",
@@ -2884,42 +3311,20 @@
         {
           "date": "2026-11-22",
           "count": 128
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.vectorStoreSupabase": {
-      "displayName": "Supabase Vector Store",
-      "category": "AI",
-      "currentCount": 126,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 83
         },
         {
-          "date": "2026-11-08",
-          "count": 125
-        },
-        {
-          "date": "2026-11-15",
-          "count": 126
-        },
-        {
-          "date": "2026-11-22",
-          "count": 126
+          "date": "2026-12-06",
+          "count": 122
         }
       ]
     },
     "n8n-nodes-base.youtube": {
       "displayName": "YouTube",
       "category": "Google",
-      "currentCount": 123,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 118,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -2936,16 +3341,80 @@
         {
           "date": "2026-11-22",
           "count": 123
+        },
+        {
+          "date": "2026-12-06",
+          "count": 118
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.vectorStoreSupabase": {
+      "displayName": "Supabase Vector Store",
+      "category": "AI",
+      "currentCount": 116,
+      "trend": "down",
+      "change": -10,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 83
+        },
+        {
+          "date": "2026-11-08",
+          "count": 125
+        },
+        {
+          "date": "2026-11-15",
+          "count": 126
+        },
+        {
+          "date": "2026-11-22",
+          "count": 126
+        },
+        {
+          "date": "2026-12-06",
+          "count": 116
+        }
+      ]
+    },
+    "n8n-nodes-base.twitter": {
+      "displayName": "X (Twitter)",
+      "category": "Social Media",
+      "currentCount": 112,
+      "trend": "down",
+      "change": -19,
+      "changePercent": -15,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 102
+        },
+        {
+          "date": "2026-11-08",
+          "count": 128
+        },
+        {
+          "date": "2026-11-15",
+          "count": 130
+        },
+        {
+          "date": "2026-11-22",
+          "count": 131
+        },
+        {
+          "date": "2026-12-06",
+          "count": 112
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.outputParserAutofixing": {
       "displayName": "Auto-fixing Output Parser",
       "category": "AI",
-      "currentCount": 121,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 111,
+      "trend": "down",
+      "change": -10,
+      "changePercent": -8,
       "history": [
         {
           "date": "2026-01-09",
@@ -2962,42 +3431,20 @@
         {
           "date": "2026-11-22",
           "count": 121
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.memoryPostgresChat": {
-      "displayName": "Postgres Chat Memory",
-      "category": "AI",
-      "currentCount": 117,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 83
         },
         {
-          "date": "2026-11-08",
-          "count": 117
-        },
-        {
-          "date": "2026-11-15",
-          "count": 117
-        },
-        {
-          "date": "2026-11-22",
-          "count": 117
+          "date": "2026-12-06",
+          "count": 111
         }
       ]
     },
     "n8n-nodes-base.xml": {
       "displayName": "XML",
       "category": "Data Transform",
-      "currentCount": 107,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
+      "currentCount": 105,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3014,16 +3461,50 @@
         {
           "date": "2026-11-22",
           "count": 107
+        },
+        {
+          "date": "2026-12-06",
+          "count": 105
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.memoryPostgresChat": {
+      "displayName": "Postgres Chat Memory",
+      "category": "AI",
+      "currentCount": 103,
+      "trend": "down",
+      "change": -14,
+      "changePercent": -12,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 83
+        },
+        {
+          "date": "2026-11-08",
+          "count": 117
+        },
+        {
+          "date": "2026-11-15",
+          "count": 117
+        },
+        {
+          "date": "2026-11-22",
+          "count": 117
+        },
+        {
+          "date": "2026-12-06",
+          "count": 103
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.toolCode": {
       "displayName": "Code Tool",
       "category": "AI",
-      "currentCount": 106,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 99,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -7,
       "history": [
         {
           "date": "2026-01-09",
@@ -3040,94 +3521,20 @@
         {
           "date": "2026-11-22",
           "count": 106
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.vectorStoreQdrant": {
-      "displayName": "Qdrant Vector Store",
-      "category": "AI",
-      "currentCount": 105,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 69
         },
         {
-          "date": "2026-11-08",
-          "count": 104
-        },
-        {
-          "date": "2026-11-15",
-          "count": 104
-        },
-        {
-          "date": "2026-11-22",
-          "count": 105
-        }
-      ]
-    },
-    "n8n-nodes-base.slackTrigger": {
-      "displayName": "Slack Trigger",
-      "category": "Communication",
-      "currentCount": 102,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 49
-        },
-        {
-          "date": "2026-11-08",
-          "count": 98
-        },
-        {
-          "date": "2026-11-15",
-          "count": 102
-        },
-        {
-          "date": "2026-11-22",
-          "count": 102
-        }
-      ]
-    },
-    "n8n-nodes-base.dateTime": {
-      "displayName": "Date & Time",
-      "category": "Data Transform",
-      "currentCount": 100,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 76
-        },
-        {
-          "date": "2026-11-08",
+          "date": "2026-12-06",
           "count": 99
-        },
-        {
-          "date": "2026-11-15",
-          "count": 100
-        },
-        {
-          "date": "2026-11-22",
-          "count": 100
         }
       ]
     },
     "n8n-nodes-base.emailReadImap": {
       "displayName": "Email (IMAP)",
       "category": "Communication",
-      "currentCount": 98,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 2,
+      "currentCount": 96,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3144,16 +3551,110 @@
         {
           "date": "2026-11-22",
           "count": 98
+        },
+        {
+          "date": "2026-12-06",
+          "count": 96
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.vectorStoreQdrant": {
+      "displayName": "Qdrant Vector Store",
+      "category": "AI",
+      "currentCount": 96,
+      "trend": "down",
+      "change": -9,
+      "changePercent": -9,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 69
+        },
+        {
+          "date": "2026-11-08",
+          "count": 104
+        },
+        {
+          "date": "2026-11-15",
+          "count": 104
+        },
+        {
+          "date": "2026-11-22",
+          "count": 105
+        },
+        {
+          "date": "2026-12-06",
+          "count": 96
+        }
+      ]
+    },
+    "n8n-nodes-base.dateTime": {
+      "displayName": "Date & Time",
+      "category": "Data Transform",
+      "currentCount": 95,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -5,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 76
+        },
+        {
+          "date": "2026-11-08",
+          "count": 99
+        },
+        {
+          "date": "2026-11-15",
+          "count": 100
+        },
+        {
+          "date": "2026-11-22",
+          "count": 100
+        },
+        {
+          "date": "2026-12-06",
+          "count": 95
+        }
+      ]
+    },
+    "n8n-nodes-base.slackTrigger": {
+      "displayName": "Slack Trigger",
+      "category": "Communication",
+      "currentCount": 94,
+      "trend": "down",
+      "change": -8,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 49
+        },
+        {
+          "date": "2026-11-08",
+          "count": 98
+        },
+        {
+          "date": "2026-11-15",
+          "count": 102
+        },
+        {
+          "date": "2026-11-22",
+          "count": 102
+        },
+        {
+          "date": "2026-12-06",
+          "count": 94
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.embeddingsGoogleGemini": {
       "displayName": "Embeddings Google Gemini",
       "category": "AI",
-      "currentCount": 89,
+      "currentCount": 86,
       "trend": "down",
-      "change": -1,
-      "changePercent": -1,
+      "change": -3,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -3170,68 +3671,20 @@
         {
           "date": "2026-11-22",
           "count": 89
-        }
-      ]
-    },
-    "n8n-nodes-base.executeCommand": {
-      "displayName": "Execute Command",
-      "category": "Utility",
-      "currentCount": 85,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 69
         },
         {
-          "date": "2026-11-08",
-          "count": 85
-        },
-        {
-          "date": "2026-11-15",
-          "count": 85
-        },
-        {
-          "date": "2026-11-22",
-          "count": 85
-        }
-      ]
-    },
-    "n8n-nodes-base.clickUp": {
-      "displayName": "ClickUp",
-      "category": "Productivity",
-      "currentCount": 83,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 47
-        },
-        {
-          "date": "2026-11-08",
-          "count": 83
-        },
-        {
-          "date": "2026-11-15",
-          "count": 83
-        },
-        {
-          "date": "2026-11-22",
-          "count": 83
+          "date": "2026-12-06",
+          "count": 86
         }
       ]
     },
     "n8n-nodes-base.redis": {
       "displayName": "Redis",
       "category": "Database & Storage",
-      "currentCount": 82,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 1,
+      "currentCount": 80,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3248,16 +3701,20 @@
         {
           "date": "2026-11-22",
           "count": 82
+        },
+        {
+          "date": "2026-12-06",
+          "count": 80
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.lmChatOllama": {
       "displayName": "Ollama Chat Model",
       "category": "AI",
-      "currentCount": 82,
-      "trend": "up",
-      "change": 3,
-      "changePercent": 4,
+      "currentCount": 78,
+      "trend": "down",
+      "change": -4,
+      "changePercent": -5,
       "history": [
         {
           "date": "2026-01-09",
@@ -3274,16 +3731,50 @@
         {
           "date": "2026-11-22",
           "count": 82
+        },
+        {
+          "date": "2026-12-06",
+          "count": 78
+        }
+      ]
+    },
+    "n8n-nodes-base.clickUp": {
+      "displayName": "ClickUp",
+      "category": "Productivity",
+      "currentCount": 76,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 47
+        },
+        {
+          "date": "2026-11-08",
+          "count": 83
+        },
+        {
+          "date": "2026-11-15",
+          "count": 83
+        },
+        {
+          "date": "2026-11-22",
+          "count": 83
+        },
+        {
+          "date": "2026-12-06",
+          "count": 76
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.chainSummarization": {
       "displayName": "Summarization Chain",
       "category": "AI",
-      "currentCount": 80,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 74,
+      "trend": "down",
+      "change": -6,
+      "changePercent": -7,
       "history": [
         {
           "date": "2026-01-09",
@@ -3300,16 +3791,50 @@
         {
           "date": "2026-11-22",
           "count": 80
+        },
+        {
+          "date": "2026-12-06",
+          "count": 74
+        }
+      ]
+    },
+    "n8n-nodes-base.executeCommand": {
+      "displayName": "Execute Command",
+      "category": "Utility",
+      "currentCount": 70,
+      "trend": "down",
+      "change": -15,
+      "changePercent": -18,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 69
+        },
+        {
+          "date": "2026-11-08",
+          "count": 85
+        },
+        {
+          "date": "2026-11-15",
+          "count": 85
+        },
+        {
+          "date": "2026-11-22",
+          "count": 85
+        },
+        {
+          "date": "2026-12-06",
+          "count": 70
         }
       ]
     },
     "n8n-nodes-base.salesforce": {
       "displayName": "Salesforce",
       "category": "CRM & Sales",
-      "currentCount": 70,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 3,
+      "currentCount": 67,
+      "trend": "down",
+      "change": -3,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -3326,42 +3851,80 @@
         {
           "date": "2026-11-22",
           "count": 70
+        },
+        {
+          "date": "2026-12-06",
+          "count": 67
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.toolSerpApi": {
-      "displayName": "SerpAPI",
-      "category": "AI",
-      "currentCount": 70,
-      "trend": "down",
-      "change": -12,
-      "changePercent": -15,
+    "n8n-nodes-base.shopify": {
+      "displayName": "Shopify",
+      "category": "E-Commerce",
+      "currentCount": 67,
+      "trend": "up",
+      "change": 2,
+      "changePercent": 3,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 65
+          "count": 27
         },
         {
           "date": "2026-11-08",
-          "count": 82
+          "count": 63
         },
         {
           "date": "2026-11-15",
-          "count": 82
+          "count": 65
         },
         {
           "date": "2026-11-22",
-          "count": 70
+          "count": 65
+        },
+        {
+          "date": "2026-12-06",
+          "count": 67
+        }
+      ]
+    },
+    "n8n-nodes-base.shopifyTrigger": {
+      "displayName": "Shopify Trigger",
+      "category": "E-Commerce",
+      "currentCount": 67,
+      "trend": "up",
+      "change": 1,
+      "changePercent": 2,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 27
+        },
+        {
+          "date": "2026-11-08",
+          "count": 63
+        },
+        {
+          "date": "2026-11-15",
+          "count": 66
+        },
+        {
+          "date": "2026-11-22",
+          "count": 66
+        },
+        {
+          "date": "2026-12-06",
+          "count": 67
         }
       ]
     },
     "n8n-nodes-base.reddit": {
       "displayName": "Reddit",
       "category": "Social Media",
-      "currentCount": 69,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 65,
+      "trend": "down",
+      "change": -4,
+      "changePercent": -6,
       "history": [
         {
           "date": "2026-01-09",
@@ -3378,83 +3941,9 @@
         {
           "date": "2026-11-22",
           "count": 69
-        }
-      ]
-    },
-    "n8n-nodes-base.shopifyTrigger": {
-      "displayName": "Shopify Trigger",
-      "category": "E-Commerce",
-      "currentCount": 66,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 27
         },
         {
-          "date": "2026-11-08",
-          "count": 63
-        },
-        {
-          "date": "2026-11-15",
-          "count": 66
-        },
-        {
-          "date": "2026-11-22",
-          "count": 66
-        }
-      ]
-    },
-    "n8n-nodes-base.spreadsheetFile": {
-      "displayName": "Spreadsheet File",
-      "category": "Data Transform",
-      "currentCount": 65,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 52
-        },
-        {
-          "date": "2026-11-08",
-          "count": 65
-        },
-        {
-          "date": "2026-11-15",
-          "count": 65
-        },
-        {
-          "date": "2026-11-22",
-          "count": 65
-        }
-      ]
-    },
-    "n8n-nodes-base.shopify": {
-      "displayName": "Shopify",
-      "category": "E-Commerce",
-      "currentCount": 65,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 27
-        },
-        {
-          "date": "2026-11-08",
-          "count": 63
-        },
-        {
-          "date": "2026-11-15",
-          "count": 65
-        },
-        {
-          "date": "2026-11-22",
+          "date": "2026-12-06",
           "count": 65
         }
       ]
@@ -3462,10 +3951,10 @@
     "@n8n/n8n-nodes-langchain.vectorStoreInMemory": {
       "displayName": "In-Memory Vector Store",
       "category": "AI",
-      "currentCount": 65,
-      "trend": "up",
-      "change": 1,
-      "changePercent": 2,
+      "currentCount": 64,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3482,16 +3971,20 @@
         {
           "date": "2026-11-22",
           "count": 65
+        },
+        {
+          "date": "2026-12-06",
+          "count": 64
         }
       ]
     },
     "n8n-nodes-base.ssh": {
       "displayName": "SSH",
       "category": "HTTP & APIs",
-      "currentCount": 59,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 58,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3508,39 +4001,47 @@
         {
           "date": "2026-11-22",
           "count": 59
+        },
+        {
+          "date": "2026-12-06",
+          "count": 58
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.lmChatMistralCloud": {
-      "displayName": "Mistral Cloud Chat Model",
-      "category": "AI",
-      "currentCount": 58,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+    "n8n-nodes-base.function": {
+      "displayName": "Function",
+      "category": "Data Transform",
+      "currentCount": 56,
+      "trend": "down",
+      "change": -108,
+      "changePercent": -66,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 41
+          "count": 316
         },
         {
           "date": "2026-11-08",
-          "count": 58
+          "count": 337
         },
         {
           "date": "2026-11-15",
-          "count": 58
+          "count": 337
         },
         {
           "date": "2026-11-22",
-          "count": 58
+          "count": 164
+        },
+        {
+          "date": "2026-12-06",
+          "count": 56
         }
       ]
     },
     "n8n-nodes-base.compression": {
       "displayName": "Compression",
       "category": "Data Transform",
-      "currentCount": 54,
+      "currentCount": 56,
       "trend": "up",
       "change": 2,
       "changePercent": 4,
@@ -3560,91 +4061,47 @@
         {
           "date": "2026-11-22",
           "count": 54
+        },
+        {
+          "date": "2026-12-06",
+          "count": 56
         }
       ]
     },
-    "n8n-nodes-base.itemLists": {
-      "displayName": "Item Lists",
+    "n8n-nodes-base.spreadsheetFile": {
+      "displayName": "Spreadsheet File",
       "category": "Data Transform",
-      "currentCount": 52,
+      "currentCount": 55,
       "trend": "down",
-      "change": -31,
-      "changePercent": -37,
+      "change": -10,
+      "changePercent": -15,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 65
+          "count": 52
         },
         {
           "date": "2026-11-08",
-          "count": 83
+          "count": 65
         },
         {
           "date": "2026-11-15",
-          "count": 83
+          "count": 65
         },
         {
           "date": "2026-11-22",
-          "count": 52
+          "count": 65
+        },
+        {
+          "date": "2026-12-06",
+          "count": 55
         }
       ]
     },
     "n8n-nodes-base.compareDatasets": {
       "displayName": "Compare Datasets",
       "category": "Data Transform",
-      "currentCount": 52,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 37
-        },
-        {
-          "date": "2026-11-08",
-          "count": 49
-        },
-        {
-          "date": "2026-11-15",
-          "count": 52
-        },
-        {
-          "date": "2026-11-22",
-          "count": 52
-        }
-      ]
-    },
-    "n8n-nodes-base.microsoftTeams": {
-      "displayName": "Microsoft Teams",
-      "category": "Communication",
-      "currentCount": 52,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 20
-        },
-        {
-          "date": "2026-11-08",
-          "count": 50
-        },
-        {
-          "date": "2026-11-15",
-          "count": 52
-        },
-        {
-          "date": "2026-11-22",
-          "count": 52
-        }
-      ]
-    },
-    "@n8n/n8n-nodes-langchain.toolWikipedia": {
-      "displayName": "Wikipedia",
-      "category": "AI",
-      "currentCount": 50,
+      "currentCount": 53,
       "trend": "up",
       "change": 1,
       "changePercent": 2,
@@ -3659,21 +4116,25 @@
         },
         {
           "date": "2026-11-15",
-          "count": 49
+          "count": 52
         },
         {
           "date": "2026-11-22",
-          "count": 50
+          "count": 52
+        },
+        {
+          "date": "2026-12-06",
+          "count": 53
         }
       ]
     },
     "n8n-nodes-base.typeformTrigger": {
       "displayName": "Typeform Trigger",
       "category": "Other",
-      "currentCount": 50,
+      "currentCount": 52,
       "trend": "up",
-      "change": 1,
-      "changePercent": 2,
+      "change": 2,
+      "changePercent": 4,
       "history": [
         {
           "date": "2026-01-09",
@@ -3690,13 +4151,77 @@
         {
           "date": "2026-11-22",
           "count": 50
+        },
+        {
+          "date": "2026-12-06",
+          "count": 52
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.lmChatMistralCloud": {
+      "displayName": "Mistral Cloud Chat Model",
+      "category": "AI",
+      "currentCount": 51,
+      "trend": "down",
+      "change": -7,
+      "changePercent": -12,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 41
+        },
+        {
+          "date": "2026-11-08",
+          "count": 58
+        },
+        {
+          "date": "2026-11-15",
+          "count": 58
+        },
+        {
+          "date": "2026-11-22",
+          "count": 58
+        },
+        {
+          "date": "2026-12-06",
+          "count": 51
+        }
+      ]
+    },
+    "n8n-nodes-base.microsoftTeams": {
+      "displayName": "Microsoft Teams",
+      "category": "Communication",
+      "currentCount": 50,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -4,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 20
+        },
+        {
+          "date": "2026-11-08",
+          "count": 50
+        },
+        {
+          "date": "2026-11-15",
+          "count": 52
+        },
+        {
+          "date": "2026-11-22",
+          "count": 52
+        },
+        {
+          "date": "2026-12-06",
+          "count": 50
         }
       ]
     },
     "n8n-nodes-base.stripeTrigger": {
       "displayName": "Stripe Trigger",
       "category": "E-Commerce",
-      "currentCount": 44,
+      "currentCount": 46,
       "trend": "up",
       "change": 2,
       "changePercent": 5,
@@ -3716,32 +4241,10 @@
         {
           "date": "2026-11-22",
           "count": 44
-        }
-      ]
-    },
-    "n8n-nodes-base.zendesk": {
-      "displayName": "Zendesk",
-      "category": "CRM & Sales",
-      "currentCount": 43,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 33
         },
         {
-          "date": "2026-11-08",
-          "count": 43
-        },
-        {
-          "date": "2026-11-15",
-          "count": 43
-        },
-        {
-          "date": "2026-11-22",
-          "count": 43
+          "date": "2026-12-06",
+          "count": 46
         }
       ]
     },
@@ -3768,16 +4271,80 @@
         {
           "date": "2026-11-22",
           "count": 43
+        },
+        {
+          "date": "2026-12-06",
+          "count": 43
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.toolWikipedia": {
+      "displayName": "Wikipedia",
+      "category": "AI",
+      "currentCount": 40,
+      "trend": "down",
+      "change": -10,
+      "changePercent": -20,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 37
+        },
+        {
+          "date": "2026-11-08",
+          "count": 49
+        },
+        {
+          "date": "2026-11-15",
+          "count": 49
+        },
+        {
+          "date": "2026-11-22",
+          "count": 50
+        },
+        {
+          "date": "2026-12-06",
+          "count": 40
+        }
+      ]
+    },
+    "n8n-nodes-base.cron": {
+      "displayName": "Cron",
+      "category": "Triggers",
+      "currentCount": 39,
+      "trend": "down",
+      "change": -102,
+      "changePercent": -72,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 232
+        },
+        {
+          "date": "2026-11-08",
+          "count": 246
+        },
+        {
+          "date": "2026-11-15",
+          "count": 246
+        },
+        {
+          "date": "2026-11-22",
+          "count": 141
+        },
+        {
+          "date": "2026-12-06",
+          "count": 39
         }
       ]
     },
     "n8n-nodes-base.pipedrive": {
       "displayName": "Pipedrive",
       "category": "CRM & Sales",
-      "currentCount": 40,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 39,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3794,16 +4361,20 @@
         {
           "date": "2026-11-22",
           "count": 40
+        },
+        {
+          "date": "2026-12-06",
+          "count": 39
         }
       ]
     },
     "@n8n/n8n-nodes-langchain.sentimentAnalysis": {
       "displayName": "Sentiment Analysis",
       "category": "AI",
-      "currentCount": 40,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 39,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -2,
       "history": [
         {
           "date": "2026-01-09",
@@ -3820,16 +4391,20 @@
         {
           "date": "2026-11-22",
           "count": 40
+        },
+        {
+          "date": "2026-12-06",
+          "count": 39
         }
       ]
     },
     "n8n-nodes-base.noCoDB": {
       "displayName": "NocoDB",
       "category": "Database & Storage",
-      "currentCount": 39,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 38,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -3846,83 +4421,39 @@
         {
           "date": "2026-11-22",
           "count": 39
+        },
+        {
+          "date": "2026-12-06",
+          "count": 38
         }
       ]
     },
-    "n8n-nodes-base.stripe": {
-      "displayName": "Stripe",
-      "category": "E-Commerce",
-      "currentCount": 39,
-      "trend": "up",
-      "change": 2,
-      "changePercent": 5,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 25
-        },
-        {
-          "date": "2026-11-08",
-          "count": 37
-        },
-        {
-          "date": "2026-11-15",
-          "count": 37
-        },
-        {
-          "date": "2026-11-22",
-          "count": 39
-        }
-      ]
-    },
-    "n8n-nodes-base.notionTrigger": {
-      "displayName": "Notion Trigger",
-      "category": "Database & Storage",
+    "n8n-nodes-base.zendesk": {
+      "displayName": "Zendesk",
+      "category": "CRM & Sales",
       "currentCount": 38,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -12,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 24
+          "count": 33
         },
         {
           "date": "2026-11-08",
-          "count": 38
+          "count": 43
         },
         {
           "date": "2026-11-15",
-          "count": 38
+          "count": 43
         },
         {
           "date": "2026-11-22",
-          "count": 38
-        }
-      ]
-    },
-    "n8n-nodes-base.wooCommerce": {
-      "displayName": "WooCommerce",
-      "category": "E-Commerce",
-      "currentCount": 38,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 14
+          "count": 43
         },
         {
-          "date": "2026-11-08",
-          "count": 37
-        },
-        {
-          "date": "2026-11-15",
-          "count": 38
-        },
-        {
-          "date": "2026-11-22",
+          "date": "2026-12-06",
           "count": 38
         }
       ]
@@ -3930,7 +4461,7 @@
     "n8n-nodes-base.trello": {
       "displayName": "Trello",
       "category": "Productivity",
-      "currentCount": 37,
+      "currentCount": 38,
       "trend": "up",
       "change": 1,
       "changePercent": 3,
@@ -3950,20 +4481,54 @@
         {
           "date": "2026-11-22",
           "count": 37
+        },
+        {
+          "date": "2026-12-06",
+          "count": 38
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.textSplitterTokenSplitter": {
-      "displayName": "Token Splitter",
-      "category": "AI",
+    "n8n-nodes-base.stripe": {
+      "displayName": "Stripe",
+      "category": "E-Commerce",
+      "currentCount": 38,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 25
+        },
+        {
+          "date": "2026-11-08",
+          "count": 37
+        },
+        {
+          "date": "2026-11-15",
+          "count": 37
+        },
+        {
+          "date": "2026-11-22",
+          "count": 39
+        },
+        {
+          "date": "2026-12-06",
+          "count": 38
+        }
+      ]
+    },
+    "n8n-nodes-base.wooCommerce": {
+      "displayName": "WooCommerce",
+      "category": "E-Commerce",
       "currentCount": 37,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 28
+          "count": 14
         },
         {
           "date": "2026-11-08",
@@ -3971,37 +4536,15 @@
         },
         {
           "date": "2026-11-15",
-          "count": 37
+          "count": 38
         },
         {
           "date": "2026-11-22",
+          "count": 38
+        },
+        {
+          "date": "2026-12-06",
           "count": 37
-        }
-      ]
-    },
-    "n8n-nodes-base.airtableTrigger": {
-      "displayName": "Airtable Trigger",
-      "category": "Database & Storage",
-      "currentCount": 36,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 21
-        },
-        {
-          "date": "2026-11-08",
-          "count": 36
-        },
-        {
-          "date": "2026-11-15",
-          "count": 36
-        },
-        {
-          "date": "2026-11-22",
-          "count": 36
         }
       ]
     },
@@ -4027,6 +4570,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 36
+        },
+        {
+          "date": "2026-12-06",
           "count": 36
         }
       ]
@@ -4054,13 +4601,77 @@
         {
           "date": "2026-11-22",
           "count": 35
+        },
+        {
+          "date": "2026-12-06",
+          "count": 35
+        }
+      ]
+    },
+    "n8n-nodes-base.airtableTrigger": {
+      "displayName": "Airtable Trigger",
+      "category": "Database & Storage",
+      "currentCount": 35,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 21
+        },
+        {
+          "date": "2026-11-08",
+          "count": 36
+        },
+        {
+          "date": "2026-11-15",
+          "count": 36
+        },
+        {
+          "date": "2026-11-22",
+          "count": 36
+        },
+        {
+          "date": "2026-12-06",
+          "count": 35
+        }
+      ]
+    },
+    "n8n-nodes-base.notionTrigger": {
+      "displayName": "Notion Trigger",
+      "category": "Database & Storage",
+      "currentCount": 35,
+      "trend": "down",
+      "change": -3,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 24
+        },
+        {
+          "date": "2026-11-08",
+          "count": 38
+        },
+        {
+          "date": "2026-11-15",
+          "count": 38
+        },
+        {
+          "date": "2026-11-22",
+          "count": 38
+        },
+        {
+          "date": "2026-12-06",
+          "count": 35
         }
       ]
     },
     "n8n-nodes-base.awsS3": {
       "displayName": "AWS S3",
       "category": "Database & Storage",
-      "currentCount": 35,
+      "currentCount": 34,
       "trend": "down",
       "change": -1,
       "changePercent": -3,
@@ -4080,16 +4691,50 @@
         {
           "date": "2026-11-22",
           "count": 35
+        },
+        {
+          "date": "2026-12-06",
+          "count": 34
+        }
+      ]
+    },
+    "n8n-nodes-base.ftp": {
+      "displayName": "FTP",
+      "category": "HTTP & APIs",
+      "currentCount": 33,
+      "trend": "up",
+      "change": 1,
+      "changePercent": 3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 21
+        },
+        {
+          "date": "2026-11-08",
+          "count": 32
+        },
+        {
+          "date": "2026-11-15",
+          "count": 32
+        },
+        {
+          "date": "2026-11-22",
+          "count": 32
+        },
+        {
+          "date": "2026-12-06",
+          "count": 33
         }
       ]
     },
     "n8n-nodes-base.mySql": {
       "displayName": "MySQL",
       "category": "Database & Storage",
-      "currentCount": 34,
+      "currentCount": 31,
       "trend": "down",
-      "change": -1,
-      "changePercent": -3,
+      "change": -3,
+      "changePercent": -9,
       "history": [
         {
           "date": "2026-01-09",
@@ -4106,16 +4751,20 @@
         {
           "date": "2026-11-22",
           "count": 34
+        },
+        {
+          "date": "2026-12-06",
+          "count": 31
         }
       ]
     },
-    "@n8n/n8n-nodes-langchain.chainRetrievalQa": {
-      "displayName": "Question and Answer Chain",
+    "@n8n/n8n-nodes-langchain.textSplitterTokenSplitter": {
+      "displayName": "Token Splitter",
       "category": "AI",
-      "currentCount": 33,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 31,
+      "trend": "down",
+      "change": -6,
+      "changePercent": -16,
       "history": [
         {
           "date": "2026-01-09",
@@ -4123,51 +4772,29 @@
         },
         {
           "date": "2026-11-08",
-          "count": 33
+          "count": 37
         },
         {
           "date": "2026-11-15",
-          "count": 33
+          "count": 37
         },
         {
           "date": "2026-11-22",
-          "count": 33
-        }
-      ]
-    },
-    "n8n-nodes-base.ftp": {
-      "displayName": "FTP",
-      "category": "HTTP & APIs",
-      "currentCount": 32,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 21
+          "count": 37
         },
         {
-          "date": "2026-11-08",
-          "count": 32
-        },
-        {
-          "date": "2026-11-15",
-          "count": 32
-        },
-        {
-          "date": "2026-11-22",
-          "count": 32
+          "date": "2026-12-06",
+          "count": 31
         }
       ]
     },
     "n8n-nodes-base.sendGrid": {
       "displayName": "SendGrid",
       "category": "Communication",
-      "currentCount": 31,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 30,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -3,
       "history": [
         {
           "date": "2026-01-09",
@@ -4184,32 +4811,10 @@
         {
           "date": "2026-11-22",
           "count": 31
-        }
-      ]
-    },
-    "n8n-nodes-base.asana": {
-      "displayName": "Asana",
-      "category": "Productivity",
-      "currentCount": 31,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 15
         },
         {
-          "date": "2026-11-08",
-          "count": 31
-        },
-        {
-          "date": "2026-11-15",
-          "count": 31
-        },
-        {
-          "date": "2026-11-22",
-          "count": 31
+          "date": "2026-12-06",
+          "count": 30
         }
       ]
     },
@@ -4236,16 +4841,80 @@
         {
           "date": "2026-11-22",
           "count": 30
+        },
+        {
+          "date": "2026-12-06",
+          "count": 30
+        }
+      ]
+    },
+    "n8n-nodes-base.asana": {
+      "displayName": "Asana",
+      "category": "Productivity",
+      "currentCount": 30,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -3,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 15
+        },
+        {
+          "date": "2026-11-08",
+          "count": 31
+        },
+        {
+          "date": "2026-11-15",
+          "count": 31
+        },
+        {
+          "date": "2026-11-22",
+          "count": 31
+        },
+        {
+          "date": "2026-12-06",
+          "count": 30
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.chainRetrievalQa": {
+      "displayName": "Question and Answer Chain",
+      "category": "AI",
+      "currentCount": 30,
+      "trend": "down",
+      "change": -3,
+      "changePercent": -9,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 28
+        },
+        {
+          "date": "2026-11-08",
+          "count": 33
+        },
+        {
+          "date": "2026-11-15",
+          "count": 33
+        },
+        {
+          "date": "2026-11-22",
+          "count": 33
+        },
+        {
+          "date": "2026-12-06",
+          "count": 30
         }
       ]
     },
     "n8n-nodes-base.mondayCom": {
       "displayName": "Monday.com",
       "category": "Productivity",
-      "currentCount": 30,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 28,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -7,
       "history": [
         {
           "date": "2026-01-09",
@@ -4262,31 +4931,39 @@
         {
           "date": "2026-11-22",
           "count": 30
+        },
+        {
+          "date": "2026-12-06",
+          "count": 28
         }
       ]
     },
-    "n8n-nodes-base.writeBinaryFile": {
-      "displayName": "Write Binary File",
-      "category": "Files",
+    "n8n-nodes-base.googleSlides": {
+      "displayName": "Google Slides",
+      "category": "Google",
       "currentCount": 27,
-      "trend": "down",
-      "change": -13,
-      "changePercent": -32,
+      "trend": "up",
+      "change": 1,
+      "changePercent": 4,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 40
+          "count": 19
         },
         {
           "date": "2026-11-08",
-          "count": 40
+          "count": 26
         },
         {
           "date": "2026-11-15",
-          "count": 40
+          "count": 26
         },
         {
           "date": "2026-11-22",
+          "count": 26
+        },
+        {
+          "date": "2026-12-06",
           "count": 27
         }
       ]
@@ -4314,6 +4991,10 @@
         {
           "date": "2026-11-22",
           "count": 27
+        },
+        {
+          "date": "2026-12-06",
+          "count": 27
         }
       ]
     },
@@ -4340,16 +5021,20 @@
         {
           "date": "2026-11-22",
           "count": 27
+        },
+        {
+          "date": "2026-12-06",
+          "count": 27
         }
       ]
     },
     "n8n-nodes-base.graphql": {
       "displayName": "GraphQL",
       "category": "HTTP & APIs",
-      "currentCount": 26,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 25,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -4,
       "history": [
         {
           "date": "2026-01-09",
@@ -4366,135 +5051,9 @@
         {
           "date": "2026-11-22",
           "count": 26
-        }
-      ]
-    },
-    "n8n-nodes-base.googleSlides": {
-      "displayName": "Google Slides",
-      "category": "Google",
-      "currentCount": 26,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 19
         },
         {
-          "date": "2026-11-08",
-          "count": 26
-        },
-        {
-          "date": "2026-11-15",
-          "count": 26
-        },
-        {
-          "date": "2026-11-22",
-          "count": 26
-        }
-      ]
-    },
-    "n8n-nodes-base.s3": {
-      "displayName": "AWS S3",
-      "category": "Database & Storage",
-      "currentCount": 26,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 15
-        },
-        {
-          "date": "2026-11-08",
-          "count": 26
-        },
-        {
-          "date": "2026-11-15",
-          "count": 26
-        },
-        {
-          "date": "2026-11-22",
-          "count": 26
-        }
-      ]
-    },
-    "n8n-nodes-base.dropbox": {
-      "displayName": "Dropbox",
-      "category": "Other",
-      "currentCount": 26,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 18
-        },
-        {
-          "date": "2026-11-08",
-          "count": 26
-        },
-        {
-          "date": "2026-11-15",
-          "count": 26
-        },
-        {
-          "date": "2026-11-22",
-          "count": 26
-        }
-      ]
-    },
-    "n8n-nodes-base.googleAnalytics": {
-      "displayName": "Google Analytics",
-      "category": "Google",
-      "currentCount": 25,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 20
-        },
-        {
-          "date": "2026-11-08",
-          "count": 25
-        },
-        {
-          "date": "2026-11-15",
-          "count": 25
-        },
-        {
-          "date": "2026-11-22",
-          "count": 25
-        }
-      ]
-    },
-    "n8n-nodes-base.mongoDb": {
-      "displayName": "MongoDB",
-      "category": "Database & Storage",
-      "currentCount": 25,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 21
-        },
-        {
-          "date": "2026-11-08",
-          "count": 25
-        },
-        {
-          "date": "2026-11-15",
-          "count": 25
-        },
-        {
-          "date": "2026-11-22",
+          "date": "2026-12-06",
           "count": 25
         }
       ]
@@ -4522,16 +5081,140 @@
         {
           "date": "2026-11-22",
           "count": 24
+        },
+        {
+          "date": "2026-12-06",
+          "count": 24
+        }
+      ]
+    },
+    "n8n-nodes-base.dropbox": {
+      "displayName": "Dropbox",
+      "category": "Other",
+      "currentCount": 24,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 18
+        },
+        {
+          "date": "2026-11-08",
+          "count": 26
+        },
+        {
+          "date": "2026-11-15",
+          "count": 26
+        },
+        {
+          "date": "2026-11-22",
+          "count": 26
+        },
+        {
+          "date": "2026-12-06",
+          "count": 24
+        }
+      ]
+    },
+    "n8n-nodes-base.openWeatherMap": {
+      "displayName": "OpenWeatherMap",
+      "category": "Other",
+      "currentCount": 24,
+      "trend": "stable",
+      "change": 0,
+      "changePercent": 0,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 22
+        },
+        {
+          "date": "2026-11-08",
+          "count": 25
+        },
+        {
+          "date": "2026-11-15",
+          "count": 25
+        },
+        {
+          "date": "2026-11-22",
+          "count": 24
+        },
+        {
+          "date": "2026-12-06",
+          "count": 24
+        }
+      ]
+    },
+    "n8n-nodes-base.googleAnalytics": {
+      "displayName": "Google Analytics",
+      "category": "Google",
+      "currentCount": 23,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -8,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 20
+        },
+        {
+          "date": "2026-11-08",
+          "count": 25
+        },
+        {
+          "date": "2026-11-15",
+          "count": 25
+        },
+        {
+          "date": "2026-11-22",
+          "count": 25
+        },
+        {
+          "date": "2026-12-06",
+          "count": 23
+        }
+      ]
+    },
+    "n8n-nodes-base.s3": {
+      "displayName": "AWS S3",
+      "category": "Database & Storage",
+      "currentCount": 23,
+      "trend": "down",
+      "change": -3,
+      "changePercent": -12,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 15
+        },
+        {
+          "date": "2026-11-08",
+          "count": 26
+        },
+        {
+          "date": "2026-11-15",
+          "count": 26
+        },
+        {
+          "date": "2026-11-22",
+          "count": 26
+        },
+        {
+          "date": "2026-12-06",
+          "count": 23
         }
       ]
     },
     "n8n-nodes-base.microsoftOneDrive": {
       "displayName": "Microsoft OneDrive",
       "category": "Other",
-      "currentCount": 24,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 22,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -8,
       "history": [
         {
           "date": "2026-01-09",
@@ -4548,42 +5231,20 @@
         {
           "date": "2026-11-22",
           "count": 24
-        }
-      ]
-    },
-    "n8n-nodes-base.openWeatherMap": {
-      "displayName": "OpenWeatherMap",
-      "category": "Other",
-      "currentCount": 24,
-      "trend": "down",
-      "change": -1,
-      "changePercent": -4,
-      "history": [
+        },
         {
-          "date": "2026-01-09",
+          "date": "2026-12-06",
           "count": 22
-        },
-        {
-          "date": "2026-11-08",
-          "count": 25
-        },
-        {
-          "date": "2026-11-15",
-          "count": 25
-        },
-        {
-          "date": "2026-11-22",
-          "count": 24
         }
       ]
     },
     "n8n-nodes-base.zohoCrm": {
       "displayName": "Zoho CRM",
       "category": "CRM & Sales",
-      "currentCount": 22,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 21,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -5,
       "history": [
         {
           "date": "2026-01-09",
@@ -4600,16 +5261,20 @@
         {
           "date": "2026-11-22",
           "count": 22
+        },
+        {
+          "date": "2026-12-06",
+          "count": 21
         }
       ]
     },
     "n8n-nodes-base.googleTasks": {
       "displayName": "Google Tasks",
       "category": "Google",
-      "currentCount": 21,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 20,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -5,
       "history": [
         {
           "date": "2026-01-09",
@@ -4626,31 +5291,39 @@
         {
           "date": "2026-11-22",
           "count": 21
+        },
+        {
+          "date": "2026-12-06",
+          "count": 20
         }
       ]
     },
-    "n8n-nodes-base.functionItem": {
-      "displayName": "Function Item",
-      "category": "Data Transform",
+    "n8n-nodes-base.mongoDb": {
+      "displayName": "MongoDB",
+      "category": "Database & Storage",
       "currentCount": 20,
       "trend": "down",
-      "change": -15,
-      "changePercent": -43,
+      "change": -5,
+      "changePercent": -20,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 35
+          "count": 21
         },
         {
           "date": "2026-11-08",
-          "count": 35
+          "count": 25
         },
         {
           "date": "2026-11-15",
-          "count": 35
+          "count": 25
         },
         {
           "date": "2026-11-22",
+          "count": 25
+        },
+        {
+          "date": "2026-12-06",
           "count": 20
         }
       ]
@@ -4658,10 +5331,10 @@
     "n8n-nodes-base.linear": {
       "displayName": "Linear",
       "category": "Productivity",
-      "currentCount": 19,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 20,
+      "trend": "up",
+      "change": 1,
+      "changePercent": 5,
       "history": [
         {
           "date": "2026-01-09",
@@ -4678,24 +5351,28 @@
         {
           "date": "2026-11-22",
           "count": 19
+        },
+        {
+          "date": "2026-12-06",
+          "count": 20
         }
       ]
     },
-    "n8n-nodes-base.renameKeys": {
-      "displayName": "Rename Keys",
-      "category": "Data Transform",
-      "currentCount": 18,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+    "n8n-nodes-base.wooCommerceTrigger": {
+      "displayName": "WooCommerce Trigger",
+      "category": "E-Commerce",
+      "currentCount": 19,
+      "trend": "up",
+      "change": 1,
+      "changePercent": 6,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 14
+          "count": 12
         },
         {
           "date": "2026-11-08",
-          "count": 18
+          "count": 17
         },
         {
           "date": "2026-11-15",
@@ -4704,6 +5381,40 @@
         {
           "date": "2026-11-22",
           "count": 18
+        },
+        {
+          "date": "2026-12-06",
+          "count": 19
+        }
+      ]
+    },
+    "@n8n/n8n-nodes-langchain.toolSerpApi": {
+      "displayName": "SerpAPI",
+      "category": "AI",
+      "currentCount": 19,
+      "trend": "down",
+      "change": -51,
+      "changePercent": -73,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 65
+        },
+        {
+          "date": "2026-11-08",
+          "count": 82
+        },
+        {
+          "date": "2026-11-15",
+          "count": 82
+        },
+        {
+          "date": "2026-11-22",
+          "count": 70
+        },
+        {
+          "date": "2026-12-06",
+          "count": 19
         }
       ]
     },
@@ -4730,31 +5441,9 @@
         {
           "date": "2026-11-22",
           "count": 18
-        }
-      ]
-    },
-    "n8n-nodes-base.wooCommerceTrigger": {
-      "displayName": "WooCommerce Trigger",
-      "category": "E-Commerce",
-      "currentCount": 18,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 12
         },
         {
-          "date": "2026-11-08",
-          "count": 17
-        },
-        {
-          "date": "2026-11-15",
-          "count": 18
-        },
-        {
-          "date": "2026-11-22",
+          "date": "2026-12-06",
           "count": 18
         }
       ]
@@ -4763,9 +5452,9 @@
       "displayName": "Mailchimp",
       "category": "Communication",
       "currentCount": 17,
-      "trend": "down",
-      "change": -1,
-      "changePercent": -6,
+      "trend": "stable",
+      "change": 0,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -4781,6 +5470,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 17
+        },
+        {
+          "date": "2026-12-06",
           "count": 17
         }
       ]
@@ -4808,6 +5501,40 @@
         {
           "date": "2026-11-22",
           "count": 17
+        },
+        {
+          "date": "2026-12-06",
+          "count": 17
+        }
+      ]
+    },
+    "n8n-nodes-base.renameKeys": {
+      "displayName": "Rename Keys",
+      "category": "Data Transform",
+      "currentCount": 16,
+      "trend": "down",
+      "change": -2,
+      "changePercent": -11,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 14
+        },
+        {
+          "date": "2026-11-08",
+          "count": 18
+        },
+        {
+          "date": "2026-11-15",
+          "count": 18
+        },
+        {
+          "date": "2026-11-22",
+          "count": 18
+        },
+        {
+          "date": "2026-12-06",
+          "count": 16
         }
       ]
     },
@@ -4834,16 +5561,50 @@
         {
           "date": "2026-11-22",
           "count": 14
+        },
+        {
+          "date": "2026-12-06",
+          "count": 14
+        }
+      ]
+    },
+    "n8n-nodes-base.pipedriveTrigger": {
+      "displayName": "Pipedrive Trigger",
+      "category": "CRM & Sales",
+      "currentCount": 12,
+      "trend": "up",
+      "change": 1,
+      "changePercent": 9,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 8
+        },
+        {
+          "date": "2026-11-08",
+          "count": 11
+        },
+        {
+          "date": "2026-11-15",
+          "count": 11
+        },
+        {
+          "date": "2026-11-22",
+          "count": 11
+        },
+        {
+          "date": "2026-12-06",
+          "count": 12
         }
       ]
     },
     "n8n-nodes-base.microsoftSql": {
       "displayName": "Microsoft SQL",
       "category": "Database & Storage",
-      "currentCount": 12,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 11,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -8,
       "history": [
         {
           "date": "2026-01-09",
@@ -4860,31 +5621,9 @@
         {
           "date": "2026-11-22",
           "count": 12
-        }
-      ]
-    },
-    "n8n-nodes-base.pipedriveTrigger": {
-      "displayName": "Pipedrive Trigger",
-      "category": "CRM & Sales",
-      "currentCount": 11,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 8
         },
         {
-          "date": "2026-11-08",
-          "count": 11
-        },
-        {
-          "date": "2026-11-15",
-          "count": 11
-        },
-        {
-          "date": "2026-11-22",
+          "date": "2026-12-06",
           "count": 11
         }
       ]
@@ -4912,6 +5651,10 @@
         {
           "date": "2026-11-22",
           "count": 11
+        },
+        {
+          "date": "2026-12-06",
+          "count": 11
         }
       ]
     },
@@ -4937,6 +5680,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 10
+        },
+        {
+          "date": "2026-12-06",
           "count": 10
         }
       ]
@@ -4964,16 +5711,20 @@
         {
           "date": "2026-11-22",
           "count": 10
+        },
+        {
+          "date": "2026-12-06",
+          "count": 10
         }
       ]
     },
     "n8n-nodes-base.mailgun": {
       "displayName": "Mailgun",
       "category": "Communication",
-      "currentCount": 9,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "currentCount": 8,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -11,
       "history": [
         {
           "date": "2026-01-09",
@@ -4990,6 +5741,10 @@
         {
           "date": "2026-11-22",
           "count": 9
+        },
+        {
+          "date": "2026-12-06",
+          "count": 8
         }
       ]
     },
@@ -5015,6 +5770,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 8
+        },
+        {
+          "date": "2026-12-06",
           "count": 8
         }
       ]
@@ -5042,6 +5801,10 @@
         {
           "date": "2026-11-22",
           "count": 7
+        },
+        {
+          "date": "2026-12-06",
+          "count": 7
         }
       ]
     },
@@ -5068,110 +5831,10 @@
         {
           "date": "2026-11-22",
           "count": 7
-        }
-      ]
-    },
-    "n8n-nodes-base.ghost": {
-      "displayName": "Ghost",
-      "category": "CMS",
-      "currentCount": 6,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 6
         },
         {
-          "date": "2026-11-08",
-          "count": 6
-        },
-        {
-          "date": "2026-11-15",
-          "count": 6
-        },
-        {
-          "date": "2026-11-22",
-          "count": 6
-        }
-      ]
-    },
-    "n8n-nodes-base.readBinaryFiles": {
-      "displayName": "Read Binary Files",
-      "category": "Files",
-      "currentCount": 5,
-      "trend": "down",
-      "change": -1,
-      "changePercent": -17,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 6
-        },
-        {
-          "date": "2026-11-08",
-          "count": 6
-        },
-        {
-          "date": "2026-11-15",
-          "count": 6
-        },
-        {
-          "date": "2026-11-22",
-          "count": 5
-        }
-      ]
-    },
-    "n8n-nodes-base.readPdf": {
-      "displayName": "Read PDF",
-      "category": "Files",
-      "currentCount": 5,
-      "trend": "down",
-      "change": -1,
-      "changePercent": -17,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 6
-        },
-        {
-          "date": "2026-11-08",
-          "count": 6
-        },
-        {
-          "date": "2026-11-15",
-          "count": 6
-        },
-        {
-          "date": "2026-11-22",
-          "count": 5
-        }
-      ]
-    },
-    "n8n-nodes-base.postgresTrigger": {
-      "displayName": "Postgres Trigger",
-      "category": "Database & Storage",
-      "currentCount": 5,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 2
-        },
-        {
-          "date": "2026-11-08",
-          "count": 5
-        },
-        {
-          "date": "2026-11-15",
-          "count": 5
-        },
-        {
-          "date": "2026-11-22",
-          "count": 5
+          "date": "2026-12-06",
+          "count": 7
         }
       ]
     },
@@ -5198,42 +5861,50 @@
         {
           "date": "2026-11-22",
           "count": 5
+        },
+        {
+          "date": "2026-12-06",
+          "count": 5
         }
       ]
     },
-    "n8n-nodes-base.gitlabTrigger": {
-      "displayName": "GitLab Trigger",
-      "category": "Developer Tools",
+    "n8n-nodes-base.ghost": {
+      "displayName": "Ghost",
+      "category": "CMS",
       "currentCount": 5,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -17,
       "history": [
         {
           "date": "2026-01-09",
-          "count": 3
+          "count": 6
         },
         {
           "date": "2026-11-08",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-11-15",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-11-22",
+          "count": 6
+        },
+        {
+          "date": "2026-12-06",
           "count": 5
         }
       ]
     },
-    "n8n-nodes-base.box": {
-      "displayName": "Box",
-      "category": "Other",
-      "currentCount": 5,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
+    "n8n-nodes-base.postgresTrigger": {
+      "displayName": "Postgres Trigger",
+      "category": "Database & Storage",
+      "currentCount": 4,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -20,
       "history": [
         {
           "date": "2026-01-09",
@@ -5250,6 +5921,10 @@
         {
           "date": "2026-11-22",
           "count": 5
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
         }
       ]
     },
@@ -5275,6 +5950,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 4
+        },
+        {
+          "date": "2026-12-06",
           "count": 4
         }
       ]
@@ -5302,6 +5981,10 @@
         {
           "date": "2026-11-22",
           "count": 4
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
         }
       ]
     },
@@ -5328,6 +6011,100 @@
         {
           "date": "2026-11-22",
           "count": 4
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
+        }
+      ]
+    },
+    "n8n-nodes-base.gitlabTrigger": {
+      "displayName": "GitLab Trigger",
+      "category": "Developer Tools",
+      "currentCount": 4,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -20,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 3
+        },
+        {
+          "date": "2026-11-08",
+          "count": 5
+        },
+        {
+          "date": "2026-11-15",
+          "count": 5
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
+        }
+      ]
+    },
+    "n8n-nodes-base.box": {
+      "displayName": "Box",
+      "category": "Other",
+      "currentCount": 4,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -20,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 2
+        },
+        {
+          "date": "2026-11-08",
+          "count": 5
+        },
+        {
+          "date": "2026-11-15",
+          "count": 5
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5
+        },
+        {
+          "date": "2026-12-06",
+          "count": 4
+        }
+      ]
+    },
+    "n8n-nodes-base.itemLists": {
+      "displayName": "Item Lists",
+      "category": "Data Transform",
+      "currentCount": 3,
+      "trend": "down",
+      "change": -49,
+      "changePercent": -94,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 65
+        },
+        {
+          "date": "2026-11-08",
+          "count": 83
+        },
+        {
+          "date": "2026-11-15",
+          "count": 83
+        },
+        {
+          "date": "2026-11-22",
+          "count": 52
+        },
+        {
+          "date": "2026-12-06",
+          "count": 3
         }
       ]
     },
@@ -5354,31 +6131,9 @@
         {
           "date": "2026-11-22",
           "count": 3
-        }
-      ]
-    },
-    "n8n-nodes-base.strapi": {
-      "displayName": "Strapi",
-      "category": "CMS",
-      "currentCount": 3,
-      "trend": "stable",
-      "change": 0,
-      "changePercent": 0,
-      "history": [
-        {
-          "date": "2026-01-09",
-          "count": 3
         },
         {
-          "date": "2026-11-08",
-          "count": 3
-        },
-        {
-          "date": "2026-11-15",
-          "count": 3
-        },
-        {
-          "date": "2026-11-22",
+          "date": "2026-12-06",
           "count": 3
         }
       ]
@@ -5406,6 +6161,10 @@
         {
           "date": "2026-11-22",
           "count": 2
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2
         }
       ]
     },
@@ -5431,6 +6190,40 @@
         },
         {
           "date": "2026-11-22",
+          "count": 2
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2
+        }
+      ]
+    },
+    "n8n-nodes-base.strapi": {
+      "displayName": "Strapi",
+      "category": "CMS",
+      "currentCount": 2,
+      "trend": "down",
+      "change": -1,
+      "changePercent": -33,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 3
+        },
+        {
+          "date": "2026-11-08",
+          "count": 3
+        },
+        {
+          "date": "2026-11-15",
+          "count": 3
+        },
+        {
+          "date": "2026-11-22",
+          "count": 3
+        },
+        {
+          "date": "2026-12-06",
           "count": 2
         }
       ]
@@ -5458,6 +6251,10 @@
         {
           "date": "2026-11-22",
           "count": 2
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2
         }
       ]
     },
@@ -5483,6 +6280,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 2
+        },
+        {
+          "date": "2026-12-06",
           "count": 2
         }
       ]
@@ -5510,6 +6311,100 @@
         {
           "date": "2026-11-22",
           "count": 2
+        },
+        {
+          "date": "2026-12-06",
+          "count": 2
+        }
+      ]
+    },
+    "n8n-nodes-base.functionItem": {
+      "displayName": "Function Item",
+      "category": "Data Transform",
+      "currentCount": 1,
+      "trend": "down",
+      "change": -19,
+      "changePercent": -95,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 35
+        },
+        {
+          "date": "2026-11-08",
+          "count": 35
+        },
+        {
+          "date": "2026-11-15",
+          "count": 35
+        },
+        {
+          "date": "2026-11-22",
+          "count": 20
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
+        }
+      ]
+    },
+    "n8n-nodes-base.writeBinaryFile": {
+      "displayName": "Write Binary File",
+      "category": "Files",
+      "currentCount": 1,
+      "trend": "down",
+      "change": -26,
+      "changePercent": -96,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 40
+        },
+        {
+          "date": "2026-11-08",
+          "count": 40
+        },
+        {
+          "date": "2026-11-15",
+          "count": 40
+        },
+        {
+          "date": "2026-11-22",
+          "count": 27
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
+        }
+      ]
+    },
+    "n8n-nodes-base.readPdf": {
+      "displayName": "Read PDF",
+      "category": "Files",
+      "currentCount": 1,
+      "trend": "down",
+      "change": -4,
+      "changePercent": -80,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 6
+        },
+        {
+          "date": "2026-11-08",
+          "count": 6
+        },
+        {
+          "date": "2026-11-15",
+          "count": 6
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
         }
       ]
     },
@@ -5535,6 +6430,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-06",
           "count": 1
         }
       ]
@@ -5562,6 +6461,10 @@
         {
           "date": "2026-11-22",
           "count": 1
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
         }
       ]
     },
@@ -5587,6 +6490,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-06",
           "count": 1
         }
       ]
@@ -5614,6 +6521,10 @@
         {
           "date": "2026-11-22",
           "count": 1
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
         }
       ]
     },
@@ -5639,6 +6550,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-06",
           "count": 1
         }
       ]
@@ -5666,6 +6581,10 @@
         {
           "date": "2026-11-22",
           "count": 1
+        },
+        {
+          "date": "2026-12-06",
+          "count": 1
         }
       ]
     },
@@ -5673,9 +6592,9 @@
       "displayName": "Workflow Trigger",
       "category": "Triggers",
       "currentCount": 0,
-      "trend": "down",
-      "change": -1,
-      "changePercent": -100,
+      "trend": "new",
+      "change": 0,
+      "changePercent": 0,
       "history": [
         {
           "date": "2026-01-09",
@@ -5691,6 +6610,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
           "count": 0
         }
       ]
@@ -5718,6 +6641,40 @@
         {
           "date": "2026-11-22",
           "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
+        }
+      ]
+    },
+    "n8n-nodes-base.readBinaryFiles": {
+      "displayName": "Read Binary Files",
+      "category": "Files",
+      "currentCount": 0,
+      "trend": "down",
+      "change": -5,
+      "changePercent": -100,
+      "history": [
+        {
+          "date": "2026-01-09",
+          "count": 6
+        },
+        {
+          "date": "2026-11-08",
+          "count": 6
+        },
+        {
+          "date": "2026-11-15",
+          "count": 6
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
         }
       ]
     },
@@ -5743,6 +6700,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
           "count": 0
         }
       ]
@@ -5770,6 +6731,10 @@
         {
           "date": "2026-11-22",
           "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
         }
       ]
     },
@@ -5795,6 +6760,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
           "count": 0
         }
       ]
@@ -5822,6 +6791,10 @@
         {
           "date": "2026-11-22",
           "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
         }
       ]
     },
@@ -5848,6 +6821,10 @@
         {
           "date": "2026-11-22",
           "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
         }
       ]
     },
@@ -5873,6 +6850,10 @@
         },
         {
           "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
           "count": 0
         }
       ]
